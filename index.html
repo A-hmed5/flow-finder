@@ -1354,10 +1354,10 @@ html body .btn.pri,html body button.pri,html body .btn.cta,html body .btn.pri.ct
 @media(max-width:899px){#dk.kopen .kit,#dk.kopen .kit:active,#dk.kopen .kit:hover,#dk.kopen .kit:focus{transform:translate(calc(var(--kx) * -1 + var(--kcx,0px)),var(--ky)) scale(1)!important}}
 #dk .kit:active{filter:brightness(.92)}
 </style></head><body>
-<header><div id="wsb"></div><div id="ub"></div><div class="md" id="md"></div><div class="tb" id="tb" role="toolbar" aria-label="Shift report"><input type="date" id="tbDt" aria-label="Report date"><select id="tbSh" aria-label="Shift"><option value="A">Shift A</option><option value="B">Shift B</option><option value="C">Shift C</option><option value="A Long">Shift A Long</option><option value="B Long">Shift B Long</option></select><button type="button" id="tbTh">Theme</button><button type="button" id="tbLast">From last report</button><button type="button" id="tbNew">New report</button><button type="button" class="tbp" id="tbSave">Save</button><button type="button" id="tbShare">Share</button></div><h1>ASC Flow Finder <small id="ds" style="font-size:11px;opacity:.9;font-weight:600"></small></h1><div class="sw"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search product, tank, line, crusher…" autocomplete="off"></div></header>
+<header><div id="wsb"></div><div id="ub"></div><div class="md" id="md"></div><div class="tb" id="tb" role="toolbar" aria-label="Shift report"><input type="date" id="tbDt" aria-label="Report date"><select id="tbSh" aria-label="Shift"><option value="A">Shift A</option><option value="B">Shift B</option><option value="C">Shift C</option><option value="A Long">Shift A Long</option><option value="B Long">Shift B Long</option></select><button type="button" id="tbTh">Theme</button><button type="button" id="tbLast">From last report</button><button type="button" id="tbNew">New report</button><button type="button" class="tbp" id="tbSave">Save</button><button type="button" id="tbShare">Share</button></div><h1>ASC Flow Finder <small id="ds" style="font-size:11px;opacity:.9;font-weight:600"></small></h1></header><div id="gs" hidden><div class="gsb"><div class="sw"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search any tab, product, tank, line, crusher…" autocomplete="off"></div><button type="button" id="gsx" aria-label="Close search">&#10005;</button></div><div id="gsr"></div></div>
 <nav id="nv"></nav>
 <main id="m"></main>
-<div id="shOv" hidden><style>#shOv #shBackBtn{margin:0 0 6px!important;flex:0 0 auto!important;align-self:flex-start}</style><div class="shb"><button type="button" id="shBackBtn" class="home-back">Back</button><div class="sh-account-row"><span id="shUser" class="sh-user-pill"></span><span class="sh-btns"><button id="shTh" type="button">Theme</button><button id="shIn" type="button">Sign in</button></span></div><nav class="sh-nav" aria-label="ASC module navigation"><button type="button" id="shBack"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></svg>Home</button>
+<div id="shOv" hidden><style>#shOv #shBackBtn{margin:0 0 6px!important;flex:0 0 auto!important;align-self:flex-start}</style><div class="shb"><button type="button" id="shBackBtn" class="home-back">Back</button><div class="sh-account-row"><span id="shUser" class="sh-user-pill"></span><span class="sh-btns"><button id="shSr" type="button" class="shsr" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><button id="shTh" type="button">Theme</button><button id="shIn" type="button">Sign in</button></span></div><nav class="sh-nav" aria-label="ASC module navigation"><button type="button" id="shBack"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7"/><path d="M5 9v12h14V9M9 21v-7h6v7"/></svg>Home</button>
 <button type="button" id="shFlow"><svg viewBox="0 0 24 24"><path d="M4 12h14M13 6l6 6-6 6"/></svg>Flow map</button>
 <button type="button" id="shQuality"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>Quality</button>
 <button type="button" id="shDashboard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="5" rx="1.5"/><rect x="13" y="11" width="8" height="10" rx="1.5"/><rect x="3" y="14" width="8" height="7" rx="1.5"/></svg>Dashboard</button>
@@ -1636,7 +1636,7 @@ var isTC=function(x){return /^Brix (TC|T\.C|Toilet)/i.test(x)};
 ['2','4'].forEach(function(id){if(!CR.some(function(c){return String(c.id)===id}))CR.push({id:id,cap:'\u2014',tk:[]})});
 CR.sort(function(a,b){return (parseInt(a.id,10)||99)-(parseInt(b.id,10)||99)});
 d.v='asd-v4';d.ts=Date.now();
-var o={CR:d.CR,TL:d.TL,TD:d.TD,LP:d.LP,MA:d.MA,LO:d.LO,TX:d.TX,OFF:d.OFF,CL:d.CL,ts:d.ts,v:d.v},j=JSON.stringify(o);
+var o={CR:d.CR,TL:d.TL,TD:d.TD,LP:d.LP,MA:d.MA,LO:d.LO,TX:d.TX,OFF:d.OFF,CL:d.CL,TO:d.TO,ts:d.ts,v:d.v},j=JSON.stringify(o);
 try{localStorage.setItem('asc_flowcfg',j)}catch(e){}
 try{sessionStorage.setItem('asc_flowcfg_s',j)}catch(e){}
 setTimeout(function(){try{if(typeof dbf==='function'){var q=dbf('flowcfg',{method:'PUT',body:j});if(q&&q.catch)q.catch(function(){})}}catch(e){}},4000);
@@ -1675,7 +1675,7 @@ ensure('4');ensure('5',{nm:'Crusher 5 · Color Tank'});
  if(CL['2']){delete CL['2'][n];if(!Object.keys(CL['2']).length)delete CL['2']}});
 CR.sort(function(a,b){return (parseInt(a.id,10)||99)-(parseInt(b.id,10)||99)});
 d.v='asd-v5';d.ts=Date.now();
-var o={CR:d.CR,TL:d.TL,TD:d.TD,LP:d.LP,MA:d.MA,LO:d.LO,TX:d.TX,OFF:d.OFF,CL:d.CL,ts:d.ts,v:d.v},j=JSON.stringify(o);
+var o={CR:d.CR,TL:d.TL,TD:d.TD,LP:d.LP,MA:d.MA,LO:d.LO,TX:d.TX,OFF:d.OFF,CL:d.CL,TO:d.TO,ts:d.ts,v:d.v},j=JSON.stringify(o);
 try{localStorage.setItem('asc_flowcfg',j)}catch(e){}
 try{sessionStorage.setItem('asc_flowcfg_s',j)}catch(e){}
 setTimeout(function(){try{if(typeof dbf==='function'){var q=dbf('flowcfg',{method:'PUT',body:j});if(q&&q.catch)q.catch(function(){})}}catch(e){}},4000);
@@ -1691,7 +1691,7 @@ Object.keys(LP).forEach(function(k){if(!/^shubam\s*4\D+5\D+6\D+7$/i.test(k.trim(
 nn.forEach(function(x){if(!LP[x])LP[x]=LP[k].slice()});delete LP[k];
 Object.keys(TL).forEach(function(t){var i=TL[t].indexOf(k);if(i>=0)TL[t].splice.apply(TL[t],[i,1].concat(nn))});
 var j=LO.indexOf(k);if(j>=0)LO.splice.apply(LO,[j,1].concat(nn))})}catch(e){}}
-const FMC=(function(){const d={CR:[],TL:{},TD:{},LP:{},MA:[],LO:[],TX:{},OFF:{},CL:{},v:'',ts:0};if(!ASDM)return d;let o=null;try{o=JSON.parse(localStorage.getItem(FMK)||'null')}catch(e){}if(!o){try{o=JSON.parse(sessionStorage.getItem('asc_flowcfg_s')||'null')}catch(e){}}if(o&&typeof o==='object')Object.keys(d).forEach(k=>{if(o[k]!=null)d[k]=o[k]});if(!(d.CR.length||Object.keys(d.TL).length||Object.keys(d.LP).length||d.MA.length)){const z={"CR": [{"id": "1", "cap": "20 Ton", "tk": ["Tank 7", "Tank 8", "Tank 4", "Tank 5", "Tank 6"], "pr": ["Oxi Gel L.S", "Oxi F.S Conc", "Oxi F.S Diluted", "Bright H.W", "Bright D.W.L", "Bright APC"]}, {"id": "2", "cap": "20 Ton", "tk": ["Tank 1", "Tank 2", "Tank 3", "Tank 7", "Tank 8"], "pr": ["Wafeer D.W.L", "Oxi D.W.L", "Bahi Gel L.S", "Rivoli Sh.Gel"]}, {"id": "3", "cap": "20 Ton", "tk": ["Tank 12", "Tank 13"], "pr": ["Dosh Sh.Gel", "Rivoli Sh.Gel", "Dosh H.W", "Rivoli H.W"]}], "TL": {"Tank 1": ["Thomason 2"], "Tank 2": ["Thomason 2"], "Tank 3": ["Thomason 2"], "Tank 4": ["B2B"], "Tank 5": ["B2B"], "Tank 6": ["B2B"], "Tank 7": ["Cubii 1"], "Tank 8": ["Cubii 1"], "Tank 12": ["Top Group"], "Tank 13": ["Top Group"]}, "TD": {}, "LP": {"Thomason 2": ["Wafeer D.W.L 4 Kg", "Oxi D.W.L 2.5 & 4 Kg"], "Cubii 1": ["Oxi Gel L.S 900 gm", "Oxi Gel L.S 2.5 & 3 & 4 Kg", "Bahi Gel L.S 900 gm", "Bahi Gel L.S 3 & 4 Kg", "Oxi F.S Diluted 1 & 2 & 3 L", "Oxi F.S Conc 1 & 1.5 L", "Rivoli Sh.Gel 2 L", "Rivoli Sh.Gel 3 L"], "Top Group": ["Dosh Sh.Gel 1.8 L", "Dosh Sh.Gel 1 L", "Dosh Sh.Gel 600 ml", "Rivoli Sh.Gel 1 L", "Rivoli Sh.Gel 500 ml", "Dosh H.W 450 ml", "Rivoli H.W 450 ml"], "B2B": ["Bright D.W.L 10 & 20 Kg", "Bright H.W 5 Kg", "Bright APC 5 & 10 L"]}, "MA": [], "LO": ["Thomason 2", "Cubii 1", "Top Group", "B2B"], "TX": {}, "OFF": {}, "ts": 0};Object.keys(z).forEach(k=>{d[k]=z[k]})}if(ASDM){ascPairs(d);ascV4(d);ascV5(d)}return d})();
+const FMC=(function(){const d={CR:[],TL:{},TD:{},LP:{},MA:[],LO:[],TX:{},OFF:{},CL:{},TO:null,v:'',ts:0};if(!ASDM)return d;let o=null;try{o=JSON.parse(localStorage.getItem(FMK)||'null')}catch(e){}if(!o){try{o=JSON.parse(sessionStorage.getItem('asc_flowcfg_s')||'null')}catch(e){}}if(o&&typeof o==='object')Object.keys(d).forEach(k=>{if(o[k]!=null)d[k]=o[k]});if(!(d.CR.length||Object.keys(d.TL).length||Object.keys(d.LP).length||d.MA.length)){const z={"CR": [{"id": "1", "cap": "20 Ton", "tk": ["Tank 7", "Tank 8", "Tank 4", "Tank 5", "Tank 6"], "pr": ["Oxi Gel L.S", "Oxi F.S Conc", "Oxi F.S Diluted", "Bright H.W", "Bright D.W.L", "Bright APC"]}, {"id": "2", "cap": "20 Ton", "tk": ["Tank 1", "Tank 2", "Tank 3", "Tank 7", "Tank 8"], "pr": ["Wafeer D.W.L", "Oxi D.W.L", "Bahi Gel L.S", "Rivoli Sh.Gel"]}, {"id": "3", "cap": "20 Ton", "tk": ["Tank 12", "Tank 13"], "pr": ["Dosh Sh.Gel", "Rivoli Sh.Gel", "Dosh H.W", "Rivoli H.W"]}], "TL": {"Tank 1": ["Thomason 2"], "Tank 2": ["Thomason 2"], "Tank 3": ["Thomason 2"], "Tank 4": ["B2B"], "Tank 5": ["B2B"], "Tank 6": ["B2B"], "Tank 7": ["Cubii 1"], "Tank 8": ["Cubii 1"], "Tank 12": ["Top Group"], "Tank 13": ["Top Group"]}, "TD": {}, "LP": {"Thomason 2": ["Wafeer D.W.L 4 Kg", "Oxi D.W.L 2.5 & 4 Kg"], "Cubii 1": ["Oxi Gel L.S 900 gm", "Oxi Gel L.S 2.5 & 3 & 4 Kg", "Bahi Gel L.S 900 gm", "Bahi Gel L.S 3 & 4 Kg", "Oxi F.S Diluted 1 & 2 & 3 L", "Oxi F.S Conc 1 & 1.5 L", "Rivoli Sh.Gel 2 L", "Rivoli Sh.Gel 3 L"], "Top Group": ["Dosh Sh.Gel 1.8 L", "Dosh Sh.Gel 1 L", "Dosh Sh.Gel 600 ml", "Rivoli Sh.Gel 1 L", "Rivoli Sh.Gel 500 ml", "Dosh H.W 450 ml", "Rivoli H.W 450 ml"], "B2B": ["Bright D.W.L 10 & 20 Kg", "Bright H.W 5 Kg", "Bright APC 5 & 10 L"]}, "MA": [], "LO": ["Thomason 2", "Cubii 1", "Top Group", "B2B"], "TX": {}, "OFF": {}, "ts": 0};Object.keys(z).forEach(k=>{d[k]=z[k]})}if(ASDM){ascPairs(d);ascV4(d);ascV5(d)}return d})();
 (function(){return;try{var V='asd-v3',st=null;try{st=JSON.parse(localStorage.getItem(FMK)||'null')}catch(e){}var ss=null;try{ss=JSON.parse(sessionStorage.getItem('asc_flowcfg_s')||'null')}catch(e){}if((st&&st.v===V)||(ss&&ss.v===V))return;var N={"CR": [{"id": "1", "cap": "20 Ton", "tk": ["Tank 7", "Tank 8", "Tank 4", "Tank 5", "Tank 6"], "pr": ["Oxi Gel L.S", "Oxi F.S Conc", "Oxi F.S Diluted", "Bright H.W", "Bright D.W.L", "Bright APC"]}, {"id": "2", "cap": "20 Ton", "tk": ["Tank 1", "Tank 2", "Tank 3", "Tank 7", "Tank 8"], "pr": ["Wafeer D.W.L", "Oxi D.W.L", "Bahi Gel L.S", "Rivoli Sh.Gel"]}, {"id": "3", "cap": "20 Ton", "tk": ["Tank 12", "Tank 13"], "pr": ["Dosh Sh.Gel", "Rivoli Sh.Gel", "Dosh H.W", "Rivoli H.W"]}], "TL": {"Tank 1": ["Thomason 2"], "Tank 2": ["Thomason 2"], "Tank 3": ["Thomason 2"], "Tank 4": ["B2B"], "Tank 5": ["B2B"], "Tank 6": ["B2B"], "Tank 7": ["Cubii 1"], "Tank 8": ["Cubii 1"], "Tank 12": ["Top Group"], "Tank 13": ["Top Group"]}, "TD": {}, "LP": {"Thomason 2": ["Wafeer D.W.L 4 Kg", "Oxi D.W.L 2.5 & 4 Kg"], "Cubii 1": ["Oxi Gel L.S 900 gm", "Oxi Gel L.S 2.5 & 3 & 4 Kg", "Bahi Gel L.S 900 gm", "Bahi Gel L.S 3 & 4 Kg", "Oxi F.S Diluted 1 & 2 & 3 L", "Oxi F.S Conc 1 & 1.5 L", "Rivoli Sh.Gel 2 L", "Rivoli Sh.Gel 3 L"], "Top Group": ["Dosh Sh.Gel 1.8 L", "Dosh Sh.Gel 1 L", "Dosh Sh.Gel 600 ml", "Rivoli Sh.Gel 1 L", "Rivoli Sh.Gel 500 ml", "Dosh H.W 450 ml", "Rivoli H.W 450 ml"], "B2B": ["Bright D.W.L 10 & 20 Kg", "Bright H.W 5 Kg", "Bright APC 5 & 10 L"]}, "MA": [], "LO": ["Thomason 2", "Cubii 1", "Top Group", "B2B"], "TX": {}, "OFF": {}};Object.keys(N).forEach(function(k){FMC[k]=JSON.parse(JSON.stringify(N[k]))});FMC.ts=Date.now();var o={CR:FMC.CR,TL:FMC.TL,TD:FMC.TD,LP:FMC.LP,MA:FMC.MA,LO:FMC.LO,TX:FMC.TX,OFF:FMC.OFF,ts:FMC.ts,v:V},s=JSON.stringify(o);try{localStorage.setItem(FMK,s)}catch(e){}try{sessionStorage.setItem('asc_flowcfg_s',s)}catch(e){}setTimeout(function(){try{if(typeof dbf==='function'){var p=dbf('flowcfg',{method:'PUT',body:s});if(p&&p.catch)p.catch(function(){})}}catch(e){}},4000);}catch(e){}})();
 const CR=ASDM?FMC.CR:[{id:'1',cap:'20 Ton',tk:['Tank 1','Tank 2','Tank 3','Tank 4']},{id:'2',cap:'20 Ton',tk:['Tank 5','Tank 6','Tank 7','Tank 8']},{id:'3',cap:'18 Ton',tk:['Tank 9','Tank 10']},{id:'4',cap:'18 Ton',tk:['Tank 11','Tank 12','Tank 16']},{id:'5',cap:'—',tk:[],oos:1},{id:'6',cap:'10 Ton',tk:['Tank 13','Tank 14']},{id:'7',cap:'10 Ton',tk:['Tank 15','Tank 16']},{id:'8',cap:'10 Ton',tk:['Poly Tank']},{id:'9',nm:'Brix Bleach Crusher',cap:'—',tk:['Brix Bleach Tank']}];
 const crN=i=>{const c=CR.find(x=>x.id===String(i));return (c&&c.nm)||'Crusher '+i};
@@ -1764,10 +1764,22 @@ if(ASDM){const PAL=['#E0245E','#1E6FD9','#2A8FD0','#1F1F24','#7B3FA0','#0F9D58',
 const brProd=b=>PR.filter(p=>brOf(p)===b);
 /* ASD home: Liquid / Toilet brand tabs */
 let HBT='liq';
-const TOIL=[['Dosh 60 gm','Line 3'],['Dosh 60 gm Export','Line 3'],['Dosh 110 gm','Line 3 & 5'],['Rivoli 110 gm','Line 4'],['Rivoli 165 gm','Line 1'],['Joy 110 gm','Line 2'],['Joy 165 gm','Line 1'],['Dr.Clean 85 gm','Line 1'],['Dr.Clean 120 gm Single','Line 1'],['Dr.Clean 120 gm Bundle','Line 1']];
+const TOI_DEF=(function(){var RC='Black,Rose,Mauve,Oud,White',DC='Black,Rose,Mauve,White',JC='White,Black,Rose,Mauve',CC='Blue,Green,Rose';
+return [{l:'Line 1',o:[['Dr.Clean 85 gm',180,CC],['Dr.Clean 120 gm Single',160,CC],['Dr.Clean 120 gm Bundle',290,CC],['Rivoli 165 gm',192,RC],['Joy 165 gm',192,JC]]},
+{l:'Line 2',o:[['Joy 110 gm',130,JC]]},
+{l:'Line 3',o:[['Dosh 110 gm',130,DC],['Dosh 60 gm',192,DC],['Dosh 60 gm Export',144,DC]]},
+{l:'Line 4',o:[['Rivoli 110 gm',143,RC]]},
+{l:'Line 5',o:[['Dosh 110 gm',130,DC]]}]})();
+/* toilet soap lines saved from Settings (ASD only); null = original lines */
+const TOIC=(function(){try{var t=ASDM?FMC.TO:null;if(!Array.isArray(t))return null;return JSON.parse(JSON.stringify(t)).filter(function(x){return x&&String(x.l||'').trim()}).map(function(x){return {l:String(x.l).trim(),o:(Array.isArray(x.o)?x.o:[]).filter(function(q){return q&&String(q[0]||'').trim()}).map(function(q){return [String(q[0]).trim(),+q[1]||0,String(q[2]||'')]})}})}catch(e){return null}})();
+const TOI_NOW=TOIC||JSON.parse(JSON.stringify(TOI_DEF));
+const TOIL=(function(){if(!TOIC)return [['Dosh 60 gm','Line 3'],['Dosh 60 gm Export','Line 3'],['Dosh 110 gm','Line 3 & 5'],['Rivoli 110 gm','Line 4'],['Rivoli 165 gm','Line 1'],['Joy 110 gm','Line 2'],['Joy 165 gm','Line 1'],['Dr.Clean 85 gm','Line 1'],['Dr.Clean 120 gm Single','Line 1'],['Dr.Clean 120 gm Bundle','Line 1']];
+var m={},a=[];TOIC.forEach(function(t){t.o.forEach(function(o){if(!m[o[0]]){m[o[0]]=[];a.push(o[0])}m[o[0]].push(t.l)})});
+return a.map(function(n){var ls=m[n],nums=ls.map(function(l){var q=/^Line (\d+)$/.exec(l);return q?q[1]:null});return [n,nums.every(Boolean)?'Line '+nums.join(' & '):ls.join(' & ')]})})();
 const TBN={dosh:'Dosh',rivoli:'Rivoli',joy:'Joy','dr.clean':'Dr.Clean'};
 const TBC={dosh:'#1F1F24',rivoli:'#0F9D58',joy:'#F29900','dr.clean':'#1E6FD9'};
-const TBR=Object.keys(TBN);
+(function(){var PAL2=['#E0245E','#7B3FA0','#00838F','#F29900','#2A8FD0','#0F9D58'],i=0;TOIL.forEach(function(x){var b=brOf(x[0]);if(!TBN[b]){TBN[b]=x[0].split(' ')[0];TBC[b]=PAL2[i++%PAL2.length]}})})();
+const TBR=Object.keys(TBN).filter(function(b){return TOIL.some(function(x){return brOf(x[0])===b})});
 const tbProd=b=>TOIL.filter(x=>brOf(x[0])===b);
 const E=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ch=(t,i,x)=>`<button class="c ${t}" data-t="${t}" data-i="${E(i)}">${E(x||i)}</button>`;
@@ -2964,7 +2976,7 @@ function modeBar(){
     go(k);
   });
   e.style.display=tab==='home'?'none':'flex';
-  document.querySelector('.sw').style.display=tab==='home'?'':'none';
+  
 }
 const kp=(go,l,v,s,c)=>`<button class="card kp" data-go="${go}"><span class="mut">${l}</span><b style="color:${c}">${v}</b><small>${s}</small></button>`;
 const LS={};try{Object.assign(LS,JSON.parse(localStorage.getItem('asc_ls')||'{}'))}catch(e){}
@@ -3216,6 +3228,10 @@ const QI_UV={'Oxi DWL|1000':6};/* export / KSA carton of a size that differs fro
 /* ASD (Shubam lines): units per carton follow the TSL Packing Weight Tolerance table (Aug. 2026). Bahi Gel HS shares the Oxi Gel HS pack sizes. */
 if(ASDM){const AU={'Oxi DWL|90':24,'Oxi DWL|100':24,'Oxi Gel H.S|25':48,'Oxi Gel H.S|50':36,'Oxi Gel H.S|75':18,'Oxi Gel H.S|90':18,'Oxi Gel H.S|105':24,'Oxi Gel L.S|100':32,'Bahi Gel H.S|30':48,'Bahi Gel H.S|90':18,'Bahi Gel H.S|125':24,'Bahi Gel L.S|900':10,'Bahi Gel L.S|3000':4,'Bahi Gel L.S|4000':3,'Oxi DWL|725':12};Object.keys(AU).forEach(k=>{QI_UN[k]=AU[k]});['25','50','75','90','105'].forEach(z=>{if(QI_UN['Oxi Gel H.S|'+z]!=null)QI_UN['Bahi Gel H.S|'+z]=QI_UN['Oxi Gel H.S|'+z]});delete QI_UN['Bahi Gel H.S|60'];delete QI_UN['Dosh Sh.Gel|45']}
 Object.keys(QI_UN).forEach(k=>{QI_CW[k]=Math.round(+k.split('|')[1]*QI_UN[k])/1000});
+/* ===== Registered products/sizes = the 'Sheet1' register of ACI_liquid_defect.xlsx. The Quality Index lists ONLY these (plus anything that has real data in the file).
+   Catalog/tolerance/carton tables elsewhere in this file must NEVER add products or sizes to the Index: to add a new product, add it here. ===== */
+const QI_REGM={"Oxi DWL":[35,110,350,600,1000,2500],"Wafeer DWL":[40,725,1800,4000],"Rivoli HW":[450,500],"Dosh H.W":[450],"Rivoli SG":[25,45,55,250,500,1000,2000,3000],"Dosh Sh.Gel":[30,350,600,1000,1800],"Oxi Gel H.S":[30,50,90,100,110,125,165,225,285,400,900],"Oxi Gel L.S":[900,2500,3000,4000],"Brix T.C":[190,200,450,500,700,750],"Brix G.C":[500,750],"Brix APC":[70,400,730,3000],"Bright DWL":[10000,20000],"Bright HW":[5000],"Brix Bleach":[950],"Brix Stain Remover":[950],"Brix Degreaser":[1000],"Bahi Gel H.S":[40,190,250],"Oxi Fabric Softener":[1000,2000,3000],"Oxi Fabric Softener Conc":[1000,1500]};
+const QI_REGP=new Set(Object.keys(QI_REGM)),QI_REGSZ=new Set();Object.keys(QI_REGM).forEach(p=>QI_REGM[p].forEach(z=>QI_REGSZ.add(p+'|'+z)));
 const QI_VR=/ksa|export|\bexp\b/i;
 function qiKgV(p,gm,txt){if(QI_VR.test(String(txt||''))&&QI_UV[p+'|'+gm]!=null)return gm*QI_UV[p+'|'+gm]/1000;return qiKg(p,gm)}
 function qiExact(p,gm,txt){return(QI_VR.test(String(txt||''))&&QI_UV[p+'|'+gm]!=null)||QI_CW[p+'|'+gm]!=null}
@@ -3249,7 +3265,7 @@ function qiData(){const P=QIS.P.slice(),out=[];
  
  const lm=new Set(live.filter(r=>r.y===QIS.Y).map(r=>r.m));
  QIS.A.forEach(r=>{if(lm.has(r[0]))return;const zn=r[3]||qiHz(P[r[2]],r[5],r[6],r[7],r[8]);out.push({y:QIS.Y,m:r[0],k:r[1]==='P'?1:0,p:P[r[2]],n:r[4],c:r[5],s:r[6],t:r[7],st:r[8],zn,z:qiZl(P[r[2]],zn),src:'A'})});
- return out.concat(live)}
+ const all=out.concat(live);if(ASDM)return all;const rp=new Set(QI_REGP);all.forEach(r=>{if(r.src!=='L')rp.add(r.p)});return all.filter(r=>r.src!=='L'||rp.has(r.p))}
 function qiDataT(){const out=[],cw=toiCW();
  try{tdRecs().forEach(x=>{const d=String(x&&x.date||'');if(!/^\d{4}-\d{2}-\d{2}$/.test(d))return;const mo=+d.slice(5,7)-1;if(mo<0||mo>11)return;
   const sc=tdN(x.scrap),c=Math.max(tdCart(x),sc),p=qiCanon(x.p||'Not specified',TOI_P),kg=+cw[p]||0;
@@ -3267,9 +3283,9 @@ const qiN=v=>Math.round(v).toLocaleString('en-US');
 const QI_XH='<th>Holds<small style="display:block">التكرار</small></th><th>Held<br>cartons<small style="display:block">المحجوز بالكرتونة</small></th><th>Scrap<br>cartons<small style="display:block">الإسكراب بالكرتونة</small></th><th>Held<br>tons<small style="display:block">المحجوز بالطن</small></th><th>Scrap<br>tons<small style="display:block">الإسكراب بالطن</small></th><th>Carton<br>kg<small style="display:block">وزن الكرتونة</small></th>';
 const qiX=(a,z)=>'<td>'+a.n+'</td><td>'+qiN(a.c)+'</td><td>'+qiN(a.s)+'</td><td>'+qiF(a.t,2)+'</td><td>'+qiF(a.st,3)+'</td><td>'+(a.c&&a.t&&!/^Mixed/.test(z||'')?(a.e?'~':'')+qiF(a.t*1000/a.c,2):'—')+'</td>';
 function qiView(){const T=QI.d==='toi',D=T?qiDataT():qiData(),K=QI.k===1?1:0,ys=[...new Set(D.map(r=>r.y).concat([QIS.Y]))].sort(),y=ys.indexOf(QI.y)>=0?QI.y:QIS.Y,inA=D.filter(r=>r.y===y),inY=inA.filter(r=>r.k===K),
- P=[...new Set(inY.map(r=>r.p).concat(K===1?(T?TOI_P:QIS.P.filter(p=>!/^Other/.test(p))):[]))].sort((a,b)=>a.localeCompare(b));
+ P=[...new Set(inY.map(r=>r.p).concat(K===1?(T?TOI_P:QIS.P.filter(p=>!/^Other/.test(p)&&(ASDM||QI_REGP.has(p)))):[]))].sort((a,b)=>a.localeCompare(b));
  if(QI.p&&P.indexOf(QI.p)<0)QI.p='';
- const zs=new Map();if(QI.p){Object.keys(QI_CW).filter(k=>k.indexOf(QI.p+'|')===0).forEach(k=>{const n=+k.split('|')[1];zs.set(qiZl(QI.p,n),n)});inY.filter(r=>r.p===QI.p).forEach(r=>{if(!zs.has(r.z))zs.set(r.z,r.zn||1e9)})}
+ const zs=new Map();if(QI.p){Object.keys(QI_CW).filter(k=>k.indexOf(QI.p+'|')===0&&(ASDM||QI_REGSZ.has(k))).forEach(k=>{const n=+k.split('|')[1];zs.set(qiZl(QI.p,n),n)});inY.filter(r=>r.p===QI.p).forEach(r=>{if(!zs.has(r.z))zs.set(r.z,r.zn||1e9)})}
  const Z=T?[]:[...zs.entries()].sort((a,b)=>a[1]-b[1]).map(a=>a[0]);if(QI.z&&Z.indexOf(QI.z)<0)QI.z='';
  const pf=r=>(!QI.p||r.p===QI.p)&&(!QI.z||r.z===QI.z),have=new Set(inA.map(r=>r.m)),months=Array.from({length:12},(_,i)=>i),np=!QI.p;
  const mo=months.map(i=>qiAg(inY.filter(r=>r.m===i&&pf(r)),qiDays(y,i),have.has(i)&&(np||K===1)));
@@ -4708,7 +4724,7 @@ m.querySelectorAll('[data-tcw]').forEach(e=>e.onchange=()=>{const c=toiCW();c[e.
 const PWA=()=>{const f=document.getElementById('shFr');return f&&f.contentWindow&&f.contentWindow.__reportDashboards};
 m.querySelectorAll('[data-pw]').forEach(e=>{const h=()=>{const a=PWA();if(a&&a.pwSet){a.pwSet(e.dataset.pw,e.tagName==='SELECT'?e.value:e.tagName==='INPUT'?xIso(e):e.dataset.v);draw(1)}};if(e.tagName==='SELECT'||e.tagName==='INPUT')e.onchange=h;else e.onclick=h});
 m.querySelectorAll('[data-pwx]').forEach(b=>b.onclick=()=>{const a=PWA();if(a&&a.pwExport)a.pwExport(b.dataset.pwx)})}
-function draw(k){try{hLive()}catch(e){console.warn('hLive',e)}let fk=null;if(k){const ae=document.activeElement;if(ae&&ae.closest&&m.contains(ae)){const an=ae.closest('.an'),at=ae.dataset.f?'f':ae.dataset.v?'v':'';if(an&&at){let ss=null,se=null;try{ss=ae.selectionStart;se=ae.selectionEnd}catch(x){}fk=[an.dataset.k,at,ae.dataset[at],ss,se]}}}PD.rec=PD.an=PD.hist=null;REC.forEach(x=>{if(x.dp==='Hold'&&kindOf(x)==='T'&&(x.n||1)<=1)x.dp=''});const s=q.value.trim().toLowerCase();modeBar();const flowMode=MODE(tab)==='home';
+function draw(k){try{hLive()}catch(e){console.warn('hLive',e)}let fk=null;if(k){const ae=document.activeElement;if(ae&&ae.closest&&m.contains(ae)){const an=ae.closest('.an'),at=ae.dataset.f?'f':ae.dataset.v?'v':'';if(an&&at){let ss=null,se=null;try{ss=ae.selectionStart;se=ae.selectionEnd}catch(x){}fk=[an.dataset.k,at,ae.dataset[at],ss,se]}}}PD.rec=PD.an=PD.hist=null;REC.forEach(x=>{if(x.dp==='Hold'&&kindOf(x)==='T'&&(x.n||1)<=1)x.dp=''});const s='';modeBar();const flowMode=MODE(tab)==='home';
 const qualityNav=QT.includes(tab)?TBQ:TBF.filter(t=>t[0]!=='home');
 document.getElementById('nv').innerHTML=qualityNav.map(t=>`<button data-n="${t[0]}" class="${t[0]===tab?'on':''}"><svg viewBox="0 0 24 24">${IC[t[0]]}</svg>${t[1]}</button>`).join('');
 document.querySelectorAll('#nv button').forEach(b=>b.onclick=()=>go(b.dataset.n));
@@ -4724,7 +4740,7 @@ if(tab!=='home'){
   
 }
 bind();if(fk){const an=[...m.querySelectorAll('.an')].find(x=>x.dataset.k===fk[0]),el=an&&an.querySelector('[data-'+fk[1]+'="'+fk[2]+'"]');if(el)try{el.focus();if(fk[3]!=null&&el.setSelectionRange)el.setSelectionRange(fk[3],fk[4])}catch(x){}}if(!k)scrollTo(0,0)}
-q.oninput=()=>draw();
+q.oninput=()=>gsRun();
 const NAMES={'abdelrahman.shaaban':'Abdelrahman Shaaban','tarek.ahmed':'Tarek Ahmed','sameh.ehab':'Sameh Ehab','osama.mohamed':'Osama Mohamed','mohamed.elshehaby':'Mohamed Elshehaby','mahmoud.ibrahim':'Mahmoud Ibrahim','m.khaled':'M. Khaled','hisham.hanafy':'Hisham Hanafy','eslam.saad':'Eslam Saad','ahmed.hamdymohame':'Ahmed Hamdy Mohamed','eldesoky.ibrahim':'Eldesoky Ibrahim','mahmoud.eldeeb':'Mahmoud Eldeeb','hazem.hamdy':'Hazem Hamdy','ahmed.ragab':'Ahmed Ragab','sami.ibrahim':'Sami Ibrahim','sherif.hefny':'Sherif Hefny','sheikh.gamaleldin':'Sheikh Gamal Eldin','ashraf.fathi':'Ashraf Fathi','eslam.abdelkhaliq':'Eslam Abdelkhaliq','ahmed.essam':'Ahmed Essam','shady.ayman':'Shady Ayman','maher.reda':'Maher Reda','ahmed.gebreel':'Ahmed Gebreel','moahmed.farag':'Moahmed Farag','mohmed.abdelbaset':'Mohmed Abdelbaset','mostafa.saeed':'Mostafa Saeed','mohamed.abdelfatah':'Mohamed Abdelfatah','hussien.gamal':'Hussien Gamal','abdelhameed.mohamed':'Abdelhameed Mohamed'};
 const MNAMES={'mohamed.khafagi':'Mohamed Khafagi','hisham.abdelhamed':'Hisham Abdelhamed','mostafa.ahmed':'Mostafa Ahmed','emad.mahmoud':'Emad Mahmoud','abdelrahman.taha':'Abdelrahman Taha','kareem.mamdouh':'Kareem Mamdouh'};
 const ALLN=Object.assign({},NAMES,MNAMES);
@@ -4733,7 +4749,7 @@ window.__ascName=()=>{try{return AUTH&&AUTH.email?uName(AUTH.email):''}catch(e){
 const ICON='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>';
 function renderShiftAuth(){
   const user=document.getElementById('shUser'),btn=document.getElementById('shIn');
-  if(user){if(AUTH){user.innerHTML=avHdr();user.appendChild(document.createTextNode(roleLabel()))}else user.textContent=roleLabel()}
+  if(user){if(AUTH){user.classList.add('upf');user.innerHTML=avCard(1)}else{user.classList.remove('upf');user.textContent=roleLabel()}}const sr0=document.getElementById('shSr');if(sr0)sr0.onclick=gsOpen;
   if(btn){
     btn.textContent=AUTH?'Sign out':ROLE==='guest'?'← Back':'Sign in';
     btn.style.display=API_KEY?'':'none';
@@ -4744,8 +4760,8 @@ const CFG_USERS=['hazem.hamdy','ahmed.ragab','osama.mohamed'];
 function cfgOk(){try{var e=String(AUTH&&AUTH.email||'').toLowerCase();return ROLE==='chemist'&&!!e&&CFG_USERS.some(function(k){return e.indexOf(k)===0})}catch(x){return false}}
 window.__cfgOk=cfgOk;
 function renderUb(){const u=document.getElementById('ub');if(!u)return;const hasF=!!m.querySelector('[data-a=save]');
-u.innerHTML=`<div class="ucw"><div class="uc">${avHdr()}<b>${E(roleLabel())}</b></div>${cfgOk()?'<button id="cfgBtn" class="cfgi" type="button" aria-label="Flow settings" title="Flow settings"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>':''}</div><div class="ua"><button id="uth" type="button" class="tso">Theme</button>${API_KEY?(AUTH?'<button id="tout" class="tso">Sign out</button>':ROLE==='guest'?'<button id="tout" class="tso">← Back</button>':'<button id="tin" class="tsi">Sign in</button>'):''}</div>`;
-const th=u.querySelector('#uth');if(th)th.onclick=tbTheme;const cb=u.querySelector('#cfgBtn');if(cb)cb.onclick=function(){if(window.__cfgOpen)window.__cfgOpen()};renderShiftAuth()}
+u.innerHTML=`<div class="ucw">${avCard()}${cfgOk()?'<button id="cfgBtn" class="cfgi" type="button" aria-label="Flow settings" title="Flow settings"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>':''}</div><div class="ua"><button id="usr" type="button" class="tso tsr" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button><button id="uth" type="button" class="tso">Theme</button>${API_KEY?(AUTH?'<button id="tout" class="tso">Sign out</button>':ROLE==='guest'?'<button id="tout" class="tso">← Back</button>':'<button id="tin" class="tsi">Sign in</button>'):''}</div>`;
+const th=u.querySelector('#uth');if(th)th.onclick=tbTheme;const sb0=u.querySelector('#usr');if(sb0)sb0.onclick=gsOpen;const cb=u.querySelector('#cfgBtn');if(cb)cb.onclick=function(){if(window.__cfgOpen)window.__cfgOpen()};renderShiftAuth()}
 const EMAIL_DOMAIN='armacorporate.com';/* put the company email domain here, e.g. 'yourcompany.com' -> email = name-key@domain */
 const EMAILS={/* optional exceptions, e.g. 'hazem.hamdy':'hazem.hamdy@yourdomain.com' */};
 const emLoad=()=>{try{return JSON.parse(localStorage.getItem('asc_emails')||'{}')}catch(e){return {}}};
@@ -4767,7 +4783,7 @@ const avByName=n=>{const k=Object.keys(ALLN).find(x=>ALLN[x]===n);return k?avOf(
 const avMeKey=()=>avKeyOf(AUTH&&AUTH.email);
 const AVB=new Map();
 function avBlob(src){if(!src||String(src).indexOf('data:')!==0)return src;let u=AVB.get(src);if(u)return u;try{const i=src.indexOf(','),bin=atob(src.slice(i+1)),a=new Uint8Array(bin.length);for(let j=0;j<bin.length;j++)a[j]=bin.charCodeAt(j);u=URL.createObjectURL(new Blob([a],{type:(/^data:([^;]+)/.exec(src)||[])[1]||'image/jpeg'}));AVB.set(src,u);return u}catch(e){return src}}
-function avHdr(){const a=AUTH?avOf(AUTH.email):'',im=a?'<img class="uav" src="'+a+'" alt="">':ICON;return AUTH?'<span class="uavw" role="button" tabindex="0" data-avedit="1" title="Change profile photo" aria-label="Change profile photo">'+im+'<span class="uae">'+AVPEN+'</span></span>':im}
+function avHdr(){const a=AUTH?avOf(AUTH.email):'',im=a?'<img class="upi" src="'+a+'" alt="">':'<span class="upi upi-ph">'+ICON+'</span>';return AUTH?'<span class="upa" role="button" tabindex="0" data-avmenu="1" title="Profile photo" aria-label="Profile photo options" aria-haspopup="menu">'+im+'<span class="upe">'+AVPEN+'</span></span>':im}
 function avRefresh(){try{renderUb()}catch(e){}try{CHS.sig='';chRefresh()}catch(e){}}
 function avPrep(file,S){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{try{const w=im.naturalWidth,h=im.naturalHeight,m=Math.min(w,h),c=document.createElement('canvas');c.width=c.height=S;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,S,S);x.imageSmoothingQuality='high';x.drawImage(im,(w-m)/2,(h-m)/2,m,m,0,0,S,S);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.8))}catch(e){rej(e)}};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('bad'))};im.src=u})}
 async function avPush(key){const c=AVC[key];if(!c||!DBU)return;const id=chSan(key),mk={id:'chavm_'+id,chat:1,avm:1,k:key,ts:c.ts,by:chMe()};
@@ -4802,8 +4818,87 @@ function avDlg(o){avDlgX();let cr=null;const S=240,P=6,fi=document.createElement
   else if(a==='cancel'){cr=null;draw()}
   else if(a==='close')avDlgX()});
  fi.addEventListener('change',()=>{const f=fi.files&&fi.files[0];if(!f)return;if(!/^image\//.test(f.type)){chToast('Please choose an image.');return}const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const mn=Math.max((S-2*P)/im.naturalWidth,(S-2*P)/im.naturalHeight);cr={im:im,min:mn,z:1,sc:mn,x:0,y:0};cr.x=(S-im.naturalWidth*mn)/2;cr.y=(S-im.naturalHeight*mn)/2;clamp();draw()};im.onerror=()=>chToast('Could not read this image.');im.src=u});
- draw()}
+ draw();
+ if(o.auto==='edit'){const s0=o.cur();if(s0){const im=new Image();im.onload=()=>{const mn=Math.max((S-2*P)/im.naturalWidth,(S-2*P)/im.naturalHeight);cr={im:im,min:mn,z:1,sc:mn,x:0,y:0};cr.x=(S-im.naturalWidth*mn)/2;cr.y=(S-im.naturalHeight*mn)/2;clamp();draw()};im.src=avBlob(s0)}}
+ else if(o.auto==='pick'||o.auto==='cam'){fi.value='';if(o.auto==='cam')fi.setAttribute('capture','user');else fi.removeAttribute('capture');fi.click()}}
 function avOpenMe(){if(!AUTH)return;const k=avMeKey(),n=uName(AUTH.email);avDlg({title:'Profile photo',name:n,g:0,cur:()=>avOf(AUTH.email),canRemove:()=>!!(AVC[k]&&AVC[k].d),onSave:d=>avPut(k,d),onRemove:()=>avPut(k,'')})}
+
+/* ===== profile photo menu (hover pencil -> View / Edit / New / Delete) ===== */
+const GSIC='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
+function avCard(inner){
+ if(!AUTH){const h0=ICON+'<b>'+E(roleLabel())+'</b>';return inner?h0:'<div class="uc">'+h0+'</div>'}
+ const p=roleLabel().split(' \u00b7 '),nm=p[0],tt=p.slice(1).join(' \u00b7 ');
+ const h=avHdr()+'<div class="upt"><b class="upn" dir="auto">'+E(nm)+'</b>'+(tt?'<span class="upr">'+E(tt)+'</span>':'')+'</div>';
+ return inner?h:'<div class="upf">'+h+'</div>'}
+function avMenuX(){const e=document.getElementById('avMenu');if(e)e.remove();document.querySelectorAll('.upa.open').forEach(x=>x.classList.remove('open'))}
+function avView(src){avMenuX();const d=document.createElement('div');d.id='avView';d.innerHTML='<img src="'+E(avBlob(src))+'" alt=""><button type="button" aria-label="Close">&#10005;</button>';d.onclick=()=>d.remove();document.body.appendChild(d)}
+function avMenuOpen(w){
+ avMenuX();if(!AUTH)return;const k=avMeKey(),src=avOf(AUTH.email),has=!!src,canDel=!!(AVC[k]&&AVC[k].d),n=uName(AUTH.email);
+ const it=(has?[['view','View photo'],['edit','Edit photo']]:[]).concat([['new',has?'New photo':'Add photo']]).concat(canDel?[['del','Delete photo']]:[]);
+ const m=document.createElement('div');m.id='avMenu';m.setAttribute('role','menu');
+ m.innerHTML=it.map(x=>'<button type="button" role="menuitem" data-avm="'+x[0]+'"'+(x[0]==='del'?' class="red"':'')+'>'+x[1]+'</button>').join('');
+ document.body.appendChild(m);w.classList.add('open');
+ const r=w.getBoundingClientRect();m.style.top=(r.bottom+8)+'px';m.style.left=Math.max(8,Math.min(r.left,window.innerWidth-m.offsetWidth-8))+'px';
+ const mk=a=>({title:'Profile photo',name:n,g:0,cur:()=>avOf(AUTH.email),canRemove:()=>canDel,onSave:d=>avPut(k,d),onRemove:()=>avPut(k,''),auto:a});
+ m.onclick=e=>{const b=e.target.closest('[data-avm]');if(!b)return;const a=b.dataset.avm;avMenuX();
+  if(a==='view')avView(src);else if(a==='edit')avDlg(mk('edit'));else if(a==='new')avDlg(mk('pick'));
+  else if(a==='del'){if(confirm('Delete your profile photo?')){avPut(k,'');chToast('Photo removed')}}}}
+document.addEventListener('click',e=>{const w=e.target&&e.target.closest&&e.target.closest('[data-avmenu]');
+ if(w){e.preventDefault();e.stopPropagation();if(document.getElementById('avMenu'))avMenuX();else avMenuOpen(w);return}
+ if(!(e.target.closest&&e.target.closest('#avMenu')))avMenuX()},true);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){avMenuX();const v=document.getElementById('avView');if(v)v.remove();gsClose();return}
+ if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.hasAttribute&&e.target.hasAttribute('data-avmenu')){e.preventDefault();e.target.click()}});
+/* ===== global search: every tab + crushers / tanks / lines / products / materials ===== */
+const GS_DR=[['Liquid','0'],['pH','4'],['Weight Variation','wv'],['Plastic','1'],['Sulphonic','5'],['Sulphonation Unit 3','11'],['Texapon','6'],['Raw material','8'],['Liquid Defect','9'],['Water Hardness','10'],['History','3']];
+function gsItems(){
+ const L=[],add=(g,t,s,f,k)=>L.push({g:g,t:t,s:s||'',f:f,k:(g+' '+t+' '+(s||'')+' '+(k||'')).toLowerCase()});
+ const nav=k=>()=>{if(k==='home'){returnToFlowHome();return}if(k==='dr'){openDailyReport();return}if(k==='docs'){openDocumentation();return}const o=document.getElementById('shOv');if(o&&!o.hidden)closeShift();go(k)};
+ add('Tabs','Home','Main page',nav('home'));
+ try{TBF.filter(t=>t[0]!=='home').forEach(t=>add('Tabs','Flow Map \u00b7 '+t[1],'Flow Map',nav(t[0]),t[1]))}catch(e){}
+ try{TBQ.forEach(t=>add('Tabs','Quality \u00b7 '+t[1],'Quality',nav(t[0]),t[1]))}catch(e){}
+ add('Tabs','Dashboard \u00b7 Overview','Dashboard',nav('db'));
+ try{DUN.forEach(x=>add('Tabs','Dashboard \u00b7 '+x[1],x[2],nav(x[0])))}catch(e){}
+ [['ls','Lab Solutions'],['mb','Microbiology'],['tm','Toll Manufacturing'],['ncr','NCR']].forEach(x=>add('Tabs',x[1],'Module',nav(x[0])));
+ add('Tabs','Daily Report','Module',nav('dr'));add('Tabs','Documentation','Module',nav('docs'));
+ GS_DR.forEach(x=>add('Tabs','Daily Report \u00b7 '+x[0],'Daily Report',()=>{openDailyReport();let n=0;const iv=setInterval(()=>{const d=shDoc();n++;if(d||n>80){clearInterval(iv);if(!d)return;setTimeout(()=>{const b=x[1]==='wv'?d.getElementById('weightVariationTab'):x[1]==='11'?(d.getElementById('sul3Tab')||d.querySelector('button[data-t="11"]')):d.querySelector('button[data-t="'+x[1]+'"]');if(b)b.click()},d.readyState==='complete'?250:800)}},100)}));
+ const ent=(t,i)=>()=>{const o=document.getElementById('shOv');if(o&&!o.hidden)closeShift();q.value='';st.push(cur);cur=[t,i];tab=tabOf(t);draw();window.scrollTo(0,0)};
+ try{CR.forEach(c=>add('Crushers',crN(c.id),c.cap&&c.cap!=='\u2014'?c.cap:'',ent('cr',c.id),'crusher '+c.id))}catch(e){}
+ try{TK.forEach(t=>add('Tanks',String(t),'',ent('tk',t)))}catch(e){}
+ try{LN.forEach(l=>add('Lines',String(l),'',ent('ln',l)))}catch(e){}
+ try{PR.forEach(p=>add('Products',String(p),'',ent('pr',p)))}catch(e){}
+ try{MA.forEach(x=>add('Plastic materials',x.id+' \u00b7 '+x.n,'',ent('ma',x.id),x.it.map(i=>i[0]).join(' ')))}catch(e){}
+ try{BR.forEach(b=>add('Brands',BN[b],'',ent('br',b)))}catch(e){}
+ return L}
+let GSL=[];
+function gsRun(){const box=document.getElementById('gsr');if(!box)return;GSL=gsItems();
+ const w=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const hit=w.length?GSL.filter(x=>w.every(a=>x.k.indexOf(a)>=0)):GSL.filter(x=>x.g==='Tabs');
+ if(!hit.length){box.innerHTML='<div class="gsg">Nothing found</div>';return}
+ let h='',g='';hit.slice(0,60).forEach(x=>{if(x.g!==g){g=x.g;h+='<div class="gsg">'+E(g)+'</div>'}h+='<button type="button" class="gsi" data-gi="'+GSL.indexOf(x)+'"><b>'+E(x.t)+'</b>'+(x.s?'<small>'+E(x.s)+'</small>':'')+'</button>'});
+ box.innerHTML=h}
+function gsOpen(){const g=document.getElementById('gs');if(!g)return;avMenuX();g.hidden=false;q.value='';gsRun();setTimeout(()=>q.focus(),30)}
+function gsClose(){const g=document.getElementById('gs');if(g&&!g.hidden){g.hidden=true;q.value=''}}
+(function(){const g=document.getElementById('gs');if(!g)return;
+ g.addEventListener('click',e=>{if(e.target===g||e.target.id==='gsx'){gsClose();return}const b=e.target.closest('[data-gi]');if(!b)return;const it=GSL[+b.dataset.gi];gsClose();if(it)setTimeout(it.f,0)})})();
+try{const stg=document.createElement('style');stg.textContent=
+'html body .upf{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:7px!important;background:transparent!important;border:0!important;box-shadow:none!important;padding:2px 0!important;margin:0!important;max-width:100%!important;width:auto!important;height:auto!important;overflow:visible!important;white-space:normal!important;border-radius:0!important;color:inherit}'+
+'.upa{position:relative;display:inline-block;width:60px;height:60px;border-radius:50%;cursor:pointer;flex:none;box-shadow:0 0 0 3px rgba(255,255,255,.9),0 4px 12px rgba(0,0,0,.28);transition:transform .15s}.upa:hover{transform:scale(1.04)}.upa:focus-visible{outline:2px solid #fff;outline-offset:4px}'+
+'.upi{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}.upi-ph{display:grid;place-items:center;background:rgba(255,255,255,.22);color:#fff}.upi-ph svg{width:30px;height:30px}'+
+'.upe{position:absolute;right:-4px;bottom:-4px;width:24px;height:24px;border-radius:50%;background:#fff;color:#1c4fb0;display:grid;place-items:center;padding:5px;box-sizing:border-box;box-shadow:0 2px 6px rgba(0,0,0,.35);opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s;pointer-events:none}.upa:hover .upe,.upa:focus-visible .upe,.upa.open .upe{opacity:1;transform:none}'+
+'.upt{display:flex;flex-direction:column;gap:1px;min-width:0;max-width:220px}.upn{font-size:15px;font-weight:700;line-height:1.25;color:inherit;overflow-wrap:anywhere}.upr{font-size:12px;font-weight:500;line-height:1.25;opacity:.82;color:inherit;overflow-wrap:anywhere}'+
+'.uavw .uae{opacity:0;transform:scale(.5);transition:opacity .15s,transform .15s}.uavw:hover .uae,.uavw:focus-visible .uae,.uavw.open .uae{opacity:1;transform:none}'+
+'.uc.uc-col,.sh-user-pill.uc-col{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px 14px 8px 10px;border-radius:16px;white-space:normal;overflow:visible;max-width:100%;height:auto}'+
+'.uc-col .uav{width:52px;height:52px}.uc-col .uavw{min-width:52px;min-height:52px;margin:0}.uc-col .uavw>svg{width:52px;height:52px;padding:12px;border-radius:50%;background:rgba(255,255,255,.2);box-sizing:border-box}.uc-col .uae{right:-2px;bottom:-2px;width:20px;height:20px;padding:4px}'+
+'.uc-col .unm{display:block;font-size:14px;font-weight:700;line-height:1.2;max-width:100%;overflow-wrap:anywhere}.uc-col .utl{display:block;font-size:11.5px;opacity:.85;line-height:1.2;max-width:100%;overflow-wrap:anywhere}'+
+'.tsr{display:inline-flex;align-items:center;justify-content:center;padding-left:10px;padding-right:10px}.shsr{display:inline-flex;align-items:center;justify-content:center}'+
+'#avMenu{position:fixed;z-index:100001;min-width:170px;background:#fff;color:#111b21;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.3);padding:6px}#avMenu button{display:block;width:100%;text-align:left;border:0;background:none;padding:10px 12px;border-radius:8px;font:inherit;font-size:14px;cursor:pointer;color:inherit}#avMenu button:hover{background:#f0f2f5}#avMenu button.red{color:#d32f2f}'+
+'#avView{position:fixed;inset:0;z-index:100002;background:rgba(0,0,0,.85);display:grid;place-items:center}#avView img{max-width:92vw;max-height:80vh;border-radius:12px;object-fit:contain}#avView button{position:absolute;top:14px;right:14px;border:0;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer;background:#fff;color:#111}'+
+'#gs{position:fixed;inset:0;z-index:99990;background:rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;padding:56px 12px 12px}#gs[hidden]{display:none}#gs .gsb,#gs #gsr{width:100%;max-width:560px;box-sizing:border-box}'+
+'#gs .gsb{display:flex;gap:8px;align-items:center;background:var(--pn,#fff);color:var(--ink,#111b21);border-radius:14px;padding:8px 10px;box-shadow:0 8px 28px rgba(0,0,0,.3)}#gs .sw{flex:1;position:relative;background:transparent;border:0}#gs .sw svg{stroke:currentColor;opacity:.7}'+
+'#gs .sw input{width:100%;box-sizing:border-box;border:0;outline:0;background:transparent;color:inherit;font:inherit;font-size:16px;padding:8px 8px 8px 34px;box-shadow:none}#gsx{border:0;background:none;color:inherit;font-size:18px;cursor:pointer;padding:6px 8px}'+
+'#gs #gsr{margin-top:8px;background:var(--pn,#fff);color:var(--ink,#111b21);border-radius:14px;max-height:calc(100vh - 150px);overflow:auto;box-shadow:0 8px 28px rgba(0,0,0,.3);padding:6px}.gsg{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;opacity:.6;padding:8px 10px 4px}'+
+'.gsi{display:block;width:100%;text-align:left;border:0;background:none;color:inherit;font:inherit;padding:9px 10px;border-radius:9px;cursor:pointer}.gsi:hover,.gsi:focus{background:rgba(127,127,127,.18)}.gsi b{display:block;font-size:14px}.gsi small{display:block;opacity:.65;font-size:12px}';
+document.head.appendChild(stg)}catch(e){}
 function chGPic(){const g=chGrp(CHS.open),me=chMe();if(!g||g.adm.indexOf(me)<0)return;chMdX();
  avDlg({title:'Group photo',name:g.name,g:1,cur:()=>g.pic||'',canRemove:()=>!!g.pic,onSave:d=>{g.pic=d;chGUpd(g,me+' changed the group photo')},onRemove:()=>{delete g.pic;chGUpd(g,me+' removed the group photo')}})}
 document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-avedit]');if(b){e.preventDefault();e.stopPropagation();avOpenMe()}},true);
@@ -5269,7 +5364,7 @@ var WS=window.__ascWs();
 var role='';try{role=sessionStorage.getItem('asc_role')||''}catch(e){}
 var TABS=[['home','\u2302 Home'],['asd','Liquid 1 and Toilet Soap'],['aci','Liquid 2 and Plastic']];
 if(role==='micro')TABS=[['asd','Liquid 1 and Toilet Soap'],['aci','Liquid 2 and Plastic']];else TABS=TABS.filter(function(t){return t[0]==='home'||t[0]===WS});
-window.__ascFlow=function(){return {LP:LP,LN:LN,CR:CR,TL:TL}};
+window.__ascFlow=function(){return {LP:LP,LN:LN,CR:CR,TL:TL,CL:CL,CF:!!(ASDM||CFGO),TO:TOIC?JSON.parse(JSON.stringify(TOIC)):null}};
 var bar=document.getElementById('wsb');
 if(bar){bar.innerHTML=TABS.map(function(t){return '<button type="button" data-ws="'+t[0]+'" class="'+(t[0]===WS?'on':'')+'">'+t[1]+'</button>'}).join('');
 bar.addEventListener('click',function(e){var b=e.target.closest('button[data-ws]');if(!b)return;var v=b.dataset.ws;if(v==='home'){try{sessionStorage.removeItem('asc_home_ok')}catch(x){}showHome();return}if(v===WS)return;
@@ -5406,7 +5501,7 @@ function onClick(e){
   if(a==='delma'){W.MA.splice(i,1);R();return}
 }
 function save(){
-  var o={CR:W.CR,TL:W.TL,TD:W.TD,LP:W.LP,MA:W.MA,LO:W.LO,TX:TX,OFF:FMC.OFF||{},CL:W.CL||{},ts:Date.now(),v:'asd-v5'},s=JSON.stringify(o);
+  var o={CR:W.CR,TL:W.TL,TD:W.TD,LP:W.LP,MA:W.MA,LO:W.LO,TX:TX,OFF:FMC.OFF||{},CL:W.CL||{},TO:FMC.TO||null,ts:Date.now(),v:'asd-v5'},s=JSON.stringify(o);
   try{localStorage.setItem(FMK,s)}catch(e){}
   try{sessionStorage.setItem('asc_flowcfg_s',s)}catch(e){}
   try{var p=dbf('flowcfg',{method:'PUT',body:s});if(p&&p.catch)p.catch(function(){})}catch(e){}
@@ -5519,6 +5614,13 @@ function RT(){var h='';
     +'<small>Name</small><input type="text" data-in="rtk" data-t="'+et+'" value="'+et+'"><small>Fed by crusher</small><div class="cfck">'+W.CR.map(function(c,j){return ck('data-a="ct" data-c="'+j+'" data-t="'+et+'"',c.tk.indexOf(t)>=0,cn(c))}).join('')+'</div>'
     +'<small>Pumps to line</small><div class="cfck">'+lines().map(function(l){return ck('data-a="tl" data-t="'+et+'" data-l="'+esc(l)+'"',W.TL[t].indexOf(l)>=0,l)}).join('')+'</div></div>'});
   return h+'<input type="text" id="cfTkN" placeholder="Tank name"><button class="cfb g" data-a="addtk">+ Add tank</button>'}
+function toiTxt(t){return (t.o||[]).map(function(o){return o[0]+' | '+(o[1]||'')+' | '+(o[2]||'')}).join('\n')}
+function toiParse(v){return lst(v).map(function(r){var p=r.split('|').map(function(x){return x.trim()});return [p[0],parseFloat(p[1])||0,String(p[2]||'').split(',').map(function(x){return x.trim()}).filter(Boolean).join(',')]}).filter(function(q){return q[0]})}
+function RO(){var h='<small>Toilet soap filling lines. Write one product per row:  Name | cartons per pallet | colours (comma separated).<br>Example:  Dosh 110 gm | 130 | Black,Rose,Mauve,White</small>';
+  (W.TO||[]).forEach(function(t,i){h+='<div class="fmr"><div class="fmh"><b>'+esc(t.l)+'</b><button class="cfx" data-a="deltoi" data-i="'+i+'">\u2715</button></div>'
+    +'<small>Name</small><input type="text" data-in="rto" data-i="'+i+'" value="'+esc(t.l)+'">'
+    +'<small>Products on this line</small><textarea data-in="tp" data-i="'+i+'">'+esc(toiTxt(t))+'</textarea></div>'});
+  return h+'<input type="text" id="cfToN" placeholder="Toilet line name, e.g. Line 6"><button class="cfb g" data-a="addtoi">+ Add toilet line</button>'}
 function RL(){var h='';
   lines().forEach(function(l){var el=esc(l);h+='<div class="fmr"><div class="fmh"><b>'+el+'</b><button class="cfx" data-a="delln" data-l="'+el+'">✕</button></div>'
     +'<small>Name</small><input type="text" data-in="rln" data-l="'+el+'" value="'+el+'"><small>Fed by tank</small><div class="cfck">'+tanks().map(function(t){return ck('data-a="tl" data-t="'+esc(t)+'" data-l="'+el+'"',W.TL[t].indexOf(l)>=0,t)}).join('')+'</div>'
@@ -5526,13 +5628,13 @@ function RL(){var h='';
   return h+'<input type="text" id="cfLnN" placeholder="Line name"><button class="cfb g" data-a="addln">+ Add line</button>'}
 function R(){var sc=ov.scrollTop,bar='<div class="cfbar"><button class="cfb" data-a="save">Save &amp; apply</button><button class="cfb g" data-a="cancel">Cancel</button></div>';
   var h='<div class="cfh"><h1>⚙ Flow settings · '+(ASDM?'ASD':'ACi')+'</h1>'+bar+'</div><div class="cft">'
-   +[['p','Products'],['c','Crushers'],['t','Tanks'],['l','Lines']].map(function(x){return '<button data-a="tab" data-v="'+x[0]+'" class="'+(ST.t===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('')+'</div>';
-  h+=ST.t==='p'?RP():ST.t==='c'?RC():ST.t==='t'?RT():RL();
+   +[['p','Products'],['c','Crushers'],['t','Tanks'],['l','Lines']].concat(ASDM?[['o','Toilet']]:[]).map(function(x){return '<button data-a="tab" data-v="'+x[0]+'" class="'+(ST.t===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('')+'</div>';
+  h+=ST.t==='p'?RP():ST.t==='c'?RC():ST.t==='t'?RT():ST.t==='o'&&ASDM?RO():RL();
   h+=bar+'<div class="cfbar"><button class="cfb r" data-a="reset">Reset to original</button></div><small>Nothing changes until you tap Save &amp; apply. Old analysis records keep the product name they were saved with.</small>';
   ov.innerHTML=h;ov.scrollTop=sc}
 function close(){if(ov){ov.remove();ov=null}W=null}
 function save(reset){
-  var oc={};if(ASDM){try{oc=(JSON.parse(localStorage.getItem(FMK)||'null')||{}).CL||{}}catch(e){}}var o=reset?{reset:1,CR:[],TL:{},TD:{},LP:{},MA:[],LO:[],TX:{},UN:[],OFF:{},CL:{},ts:Date.now()}:{CR:W.CR,TL:W.TL,TD:W.TD,LP:W.LP,MA:W.MA,LO:W.LO,TX:W.TX,UN:W.UN,OFF:W.OFF,CL:oc,ts:Date.now()},s=JSON.stringify(o);
+  var oc={};if(ASDM){try{oc=(JSON.parse(localStorage.getItem(FMK)||'null')||{}).CL||{}}catch(e){}}var o=reset?{reset:1,CR:[],TL:{},TD:{},LP:{},MA:[],LO:[],TX:{},UN:[],OFF:{},CL:{},ts:Date.now()}:{CR:W.CR,TL:W.TL,TD:W.TD,LP:W.LP,MA:W.MA,LO:W.LO,TX:W.TX,UN:W.UN,OFF:W.OFF,CL:oc,TO:ASDM?W.TO:undefined,ts:Date.now()},s=JSON.stringify(o);
   try{localStorage.setItem(FMK,s)}catch(e){}
   try{sessionStorage.setItem(SK2,s)}catch(e){}
   ov.innerHTML='<div class="fmr" style="margin-top:40px;text-align:center"><b>Saving…</b></div>';
@@ -5555,12 +5657,15 @@ function onClick(e){var b=e.target.closest('button[data-a]');if(!b)return;
     var o={id:n,cap:'—',tk:[]};if(!/^\d+$/.test(n))o.nm=n;W.CR.push(o);R();return}
   if(a==='addtk'){n=val('cfTkN');if(!n)return;if(W.TL[n]){alert('This tank already exists.');return}W.TL[n]=[];R();return}
   if(a==='addln'){n=val('cfLnN');if(!n)return;if(W.LP[n]){alert('This line already exists.');return}W.LP[n]=[];W.LO.push(n);R();return}
+  if(a==='addtoi'){n=val('cfToN');if(!n)return;if((W.TO||[]).some(function(z){return z.l.toLowerCase()===n.toLowerCase()})){alert('This toilet line already exists.');return}(W.TO=W.TO||[]).push({l:n,o:[]});R();return}
+  if(a==='deltoi'){if(confirm('Remove '+W.TO[i].l+'?')){W.TO.splice(i,1);R()}return}
   if(a==='delcr'){if(confirm('Remove '+cn(W.CR[i])+'?')){W.CR.splice(i,1);R()}return}
   if(a==='deltk'){if(confirm('Remove '+t+'?')){delete W.TL[t];delete W.TD[t];delete W.TX[t];W.CR.forEach(function(c){c.tk=c.tk.filter(function(x){return x!==t})});R()}return}
   if(a==='delln'){if(confirm('Remove '+l+'?')){delete W.LP[l];W.LO=W.LO.filter(function(x){return x!==l});Object.keys(W.TL).forEach(function(k){W.TL[k]=W.TL[k].filter(function(x){return x!==l})});R()}return}}
 function onChange(e){var x=e.target,a=g(x,'data-a'),k=g(x,'data-in'),p=g(x,'data-p'),on=x.checked,t=g(x,'data-t'),l=g(x,'data-l'),c;
   if(k==='rcr'){c=W.CR[+g(x,'data-i')];var v=x.value.trim().replace(/&/g,'');if(v&&v!==cn(c)){if(v==='Crusher '+c.id)delete c.nm;else c.nm=v}R();return}
   if(k==='rtk'){var v2=x.value.trim();if(v2&&v2!==t){if(W.TL[v2])alert('A tank with this name already exists.');else renTk(t,v2)}R();return}
+  if(k==='rto'){var v4=x.value.trim(),ti=+g(x,'data-i');if(v4&&W.TO[ti]&&v4!==W.TO[ti].l){if(W.TO.some(function(z,j){return j!==ti&&z.l.toLowerCase()===v4.toLowerCase()}))alert('A toilet line with this name already exists.');else W.TO[ti].l=v4}R();return}
   if(k==='rln'){var v3=x.value.trim();if(v3&&v3!==l){if(W.LP[v3])alert('A line with this name already exists.');else renLn(l,v3)}R();return}
   if(k==='ren'){var nn=x.value.trim();if(nn&&nn!==p){rename(p,nn);ST.o=nn}else ST.o=p;R();return}
   if(!a||x.tagName!=='INPUT')return;
@@ -5574,9 +5679,10 @@ function onChange(e){var x=e.target,a=g(x,'data-a'),k=g(x,'data-in'),p=g(x,'data
 function onInput(e){var x=e.target,k=g(x,'data-in');
   if(x.id==='cfQ'){var q=x.value.trim().toLowerCase();ov.querySelectorAll('details.fp').forEach(function(d){d.style.display=(!q||g(d,'data-n').indexOf(q)>=0)?'':'none'});return}
   if(k==='cap'){W.CR[+g(x,'data-i')].cap=x.value.trim()||'—'}
-  else if(k==='lp'){W.LP[g(x,'data-l')]=U(lst(x.value))}}
+  else if(k==='lp'){W.LP[g(x,'data-l')]=U(lst(x.value))}
+  else if(k==='tp'){var tt=W.TO[+g(x,'data-i')];if(tt)tt.o=toiParse(x.value)}}
 window.__cfgOpen=function(){if(!cfgOk()||ov)return;
-  W={CR:CL(CR),TL:CL(TL),TD:CL(TD),LP:CL(LP),MA:CL(MA),LO:LINE_ORDER.slice(),TX:CL(TX),UN:CL(UN),OFF:CL(offs())};
+  W={CR:CL(CR),TL:CL(TL),TD:CL(TD),LP:CL(LP),MA:CL(MA),LO:LINE_ORDER.slice(),TX:CL(TX),UN:CL(UN),OFF:CL(offs())};if(ASDM)W.TO=CL(TOI_NOW);
   ov=document.createElement('div');ov.id='cfOv';document.body.appendChild(ov);
   ov.addEventListener('click',onClick);ov.addEventListener('change',onChange);ov.addEventListener('input',onInput);R();ov.scrollTop=0};
 // ACi: pull the shared settings saved by the 3 managers (ASD is pulled by the flow-map script)
@@ -6443,7 +6549,7 @@ html.asc-classic .fxic{display:none!important}
 
 <div class="top"><div class="app-title-group"><button class="btn home-back" id="backHome" type="button">⌂ Home</button><div><h1>TSL ASC · Daily Operations Log</h1><p class="sub">Record the shift and press Save to store it in the dashboards. Use Share to send it via WhatsApp or Teams</p></div></div>
 <div class="fl"><input type="date" id="dt" aria-label="Date"><select id="sh" aria-label="Shift"><option value="A">Shift A</option><option value="B">Shift B</option><option value="C">Shift C</option><option value="A Long">Shift A Long</option><option value="B Long">Shift B Long</option></select>
-<button class="btn" id="lst">From last report</button><button class="btn" id="nw">New report</button><button class="btn pri" id="sv">Save</button><button class="btn" id="shr">Share</button><span id="topDl"></span><button class="btn" id="xlOpen" type="button" title="Open the database in Excel">Open Excel</button><button class="btn" id="th">Theme</button></div></div>
+<button class="btn" id="lst">From last report</button><button class="btn" id="nw">New report</button><button class="btn pri" id="sv">Save</button><button class="btn" id="shr">Share</button><span id="topDl"></span><button class="btn" id="xlOpen" type="button" title="Open the database in Excel">Open Excel</button></div></div>
 
 <div class="ks" id="ks"></div>
 <nav class="tabs" id="tabs" aria-label="Main navigation"><button type="button" class="home-nav-item" data-home-nav="1" title="Back to home">⌂ Home</button><button data-t="0">Liquid</button><button data-t="4">pH</button><button type="button" id="weightVariationTab">Weight Variation</button><button data-t="1">Plastic</button><button data-t="5">Sulphonic</button><button data-t="11" id="sul3Tab">Sulphonation Unit 3</button><button data-t="6">Texapon</button><button data-t="8">Raw material</button><button data-t="9">Liquid Defect</button><button data-t="10">Water Hardness</button><button type="button" id="documentationTab" hidden aria-hidden="true" tabindex="-1">Documentation</button><button type="button" data-flow-nav="1" id="processTab" hidden>Process</button><button data-t="3" id="t3">History</button></nav>
@@ -6692,7 +6798,25 @@ function qcPhFooter(T){
  const row=[];cells.forEach(x=>{if(x[1]<1)return;row.push({v:x[0],s:'wvn',cs:x[1]});for(let k=1;k<x[1];k++)row.push(null)});row.ht=24;
  return [sp,row]}
 
-const LINES=(function(){try{if(window.parent.__ascWs()==='asd'){var f=window.parent.__ascFlow();if(f&&f.LN&&f.LN.length)return f.LN.slice()}}catch(e){}return ['Thomason 1','Thomason 2','Thomason 3','Easy pack','Bellapack 1','Bellapack 2,4,5','Bellapack 3','Cubii 1','Cubii 2','Cubii 3','Cubii 4','Cubii 5','Cubii 6','Cubii 7','Fill pack']})();
+/* ===== Flow settings -> Daily Report: lines / products / crushers / tanks added in Settings show up here ===== */
+const ASC_FL=(function(){try{var f=window.parent.__ascFlow&&window.parent.__ascFlow();return f&&f.LN&&f.LP?f:null}catch(e){return null}})();
+const ASC_IS_ASD=(function(){try{return window.parent.__ascWs()==='asd'}catch(e){return false}})();
+const ASC_DEF_LINES=['Thomason 1','Thomason 2','Thomason 3','Easy pack','Bellapack 1','Bellapack 2,4,5','Bellapack 3','Cubii 1','Cubii 2','Cubii 3','Cubii 4','Cubii 5','Cubii 6','Cubii 7','Fill pack'];
+const ascKey=function(s){return String(s||'').toLowerCase().replace(/thomsone/g,'thomason').replace(/cubbi/g,'cubii').replace(/[^a-z0-9]/g,'')};
+const ASC_DEF_MAP=(function(){var m={};ASC_DEF_LINES.forEach(function(n){m[ascKey(n)]=n});return m})();
+/* flow-map line name (Cubbi 5, Bella Pack 3 ...) -> Daily Report line name (Cubii 5, Bellapack 3 ...) */
+const ascLn=function(n){return ASC_IS_ASD?n:(ASC_DEF_MAP[ascKey(n)]||n)};
+const LINES=(function(){
+ if(ASC_IS_ASD){if(ASC_FL&&ASC_FL.LN.length)return ASC_FL.LN.slice();return ASC_DEF_LINES.slice()}
+ if(!ASC_FL||!ASC_FL.CF)return ASC_DEF_LINES.slice();
+ var have=ASC_FL.LN.map(ascLn),out=ASC_DEF_LINES.filter(function(n){return have.indexOf(n)>=0});
+ have.forEach(function(n){if(out.indexOf(n)<0)out.push(n)});
+ return out.length?out:ASC_DEF_LINES.slice()})();
+/* a draft saved earlier may miss the lines added later in Settings (and keep empty rows of removed lines) */
+function ascSyncLiq(r){if(!r||!Array.isArray(r.liq))return;
+ LINES.forEach(function(l){if(!r.liq.some(function(x){return x&&x.l===l}))r.liq.push({l:l,p:'',m:'L',s:'',n:'',ph1:'',ph2:'',ph1Time:'',ph2Time:''})});
+ r.liq=r.liq.filter(function(x){return !x||LINES.indexOf(x.l)>=0||x.p||x.s||x.n||x.c||x.co||x.ph1||x.ph2})}
+
 /* [product, variants, stacking group] */
 const FAM=[
 ['Oxi DWL',['Green Lemon','Yellow Lemon','Mint','Mandarin','Red Apple','Green Apple'],'D'],
@@ -7670,7 +7794,7 @@ const texInBlank=()=>({time:'',samplePoint:'',sampleFor:'',usedAcid:'',sendingTo
 const texTankBlank=()=>({time:'',samplePoint:'',sampleFor:'',usedAcid:'',am:'',fs:'',ph1:'',colour:''});
 const blank=()=>({id:null,date:TD(),shift:'A',liq:LINES.map(l=>({l,p:'',m:'L',s:'',n:'',ph1:'',ph2:'',ph1Time:'',ph2Time:''})),pl:PM.map(q=>({m:q[0],p:'',s:'',n:'',st:'Running'})),phx:[],hd:[holdBlank()],sul:[sulBlank()],sul3:[sulBlank()],texIn:[texInBlank()],texTanks:[texTankBlank()]});
 RMD=DB.rawDraft?Object.assign(rawBlank(),DB.rawDraft):rawBlank();
-let D=DB.draft||blank();D.phTime1=D.phTime1||((D.liq||[]).find(x=>x.ph1Time)||{}).ph1Time||'';D.phTime2=D.phTime2||((D.liq||[]).find(x=>x.ph2Time)||{}).ph2Time||'';D.hd=(Array.isArray(D.hd)?D.hd:[]).map(holdNormalize);if(!D.hd.length)D.hd=[holdBlank()];D.sul=Array.isArray(D.sul)&&D.sul.length?D.sul:[sulBlank()];D.sul3=Array.isArray(D.sul3)&&D.sul3.length?D.sul3:[sulBlank()];D.texIn=Array.isArray(D.texIn)&&D.texIn.length?D.texIn:[texInBlank()];D.texTanks=Array.isArray(D.texTanks)&&D.texTanks.length?D.texTanks:[texTankBlank()];phApply(false);
+let D=DB.draft||blank();try{ascSyncLiq(D)}catch(e){}D.phTime1=D.phTime1||((D.liq||[]).find(x=>x.ph1Time)||{}).ph1Time||'';D.phTime2=D.phTime2||((D.liq||[]).find(x=>x.ph2Time)||{}).ph2Time||'';D.hd=(Array.isArray(D.hd)?D.hd:[]).map(holdNormalize);if(!D.hd.length)D.hd=[holdBlank()];D.sul=Array.isArray(D.sul)&&D.sul.length?D.sul:[sulBlank()];D.sul3=Array.isArray(D.sul3)&&D.sul3.length?D.sul3:[sulBlank()];D.texIn=Array.isArray(D.texIn)&&D.texIn.length?D.texIn:[texInBlank()];D.texTanks=Array.isArray(D.texTanks)&&D.texTanks.length?D.texTanks:[texTankBlank()];phApply(false);
 D.pl.forEach(x=>{if(x.m==='Blowing 1')x.m='Injection 1';else if(x.m==='Blowing 2')x.m='Injection 2';else if(x.m==='Blowing 3')x.m='Injection 3'});
 if(!D.pl.some(x=>x.m==='Foil Seal'))D.pl.push({m:'Foil Seal',p:'',s:'',n:'',st:'Running'});
 // Preserve previously auto-filled rows so the latest exact local stacking map can refresh them after initialization.
@@ -7783,18 +7907,22 @@ function stackLocal(key,name){
  return 0;
 }
 // Remember a manually typed local stacking so the same SKU auto-fills next time.
-function learnStack(x){
+function learnStack(x,clr){
  if(!x||!x.p||isStop(x))return;
  const parts=String(x.p).split('| SKU: '),k0=normProduct((parts[1]||parts[0]).trim()),n=parseFloat(x.s);
- if(!k0||!(n>0))return;
- DB.learnedStack=DB.learnedStack||{};DB.learnedStack[(x.m==='E'?'E:':'')+k0]=n;
+ if(!k0)return;
+ const mt=x.m==='E'?(x.k==='KSA'?'K:':x.k==='Sudan'?'S:':'E:'):'',kk=mt+k0;
+ DB.learnedStack=DB.learnedStack||{};
+ if(n>0)DB.learnedStack[kk]=n;
+ else if(clr&&!String(x.s||'').trim())delete DB.learnedStack[kk];
 }
 function fill(x){
  const raw=String(x.p||''),parts=raw.split('| SKU: '),base=parts[0].trim(),sku=(parts[1]||'').trim();
  if(x.m==='E'&&x.k==='KSA'&&x.p&&!stkHasKSA(x.p))x.k='';
  const key=normProduct(sku||base),mt=x.m==='E'?(x.k==='KSA'?'K':x.k==='Sudan'?'S':'E'):'L';
  /* 1) unified table (market-aware) */
- let v=stkLookup(sku||base,mt);
+ const lkk=(mt==='L'?'':mt+':')+key,lrn=DB.learnedStack&&DB.learnedStack[lkk];
+ let v=lrn>0?lrn:stkLookup(sku||base,mt);
  /* 2) older logic when the table has no row for this product */
  if(!v&&x.m==='E'&&x.k!=='Sudan'){
    v=LM[base.toLowerCase()]||0;
@@ -9110,12 +9238,7 @@ if(S.t===5){
  D.sul.map((x,i)=>'<div class="process-record"><div class="process-record-head"><strong>'+(ASDW?'Sulphonation Unit 1':'Sulphonation Unit 2')+' Report '+(i+1)+'</strong>'+(D.sul.length>1?xb('sul',i):'')+'</div>'+
  '<div class="process-meta">'+procSel('sul',i,'shift','Shift',x.shift||D.shift,SHIFT_OPTS)+procSel('sul',i,'time','Time',x.time,TIME_OPTS,'Select time')+'</div>'+
  '<div class="process-grid"><div class="process-card"><h3>Reactor Analysis</h3><div class="process-grid">'+
- procField('sul',i,'amr','A.M %',x.amr,'A.M result','number')+
  procField('sul',i,'avr','A.V',x.avr,'A.V result','number')+
- procField('sul',i,'colourr','Colour',x.colourr,'Colour result','number')+
- procField('sul',i,'freeSulphuricr','Free sulphuric %',x.freeSulphuricr,'F.S result','number')+
- procField('sul',i,'freeOilr','Free oil %',x.freeOilr,'Free oil result','number')+
- procField('sul',i,'moisturer','Moisture %',x.moisturer??'','Moisture result','number')+
  '</div></div><div class="process-card"><h3>Finish Analysis</h3><div class="process-grid">'+
  procField('sul',i,'am','A.M %',x.am,'A.M result','number','min. 96%')+
  procField('sul',i,'av','A.V',x.av,'A.V result','number','175 – 185')+
@@ -9138,12 +9261,7 @@ if(S.t===11){
  D.sul3.map((x,i)=>'<div class="process-record"><div class="process-record-head"><strong>Sulphonation Unit 3 Report '+(i+1)+'</strong>'+(D.sul3.length>1?xb('sul3',i):'')+'</div>'+
  '<div class="process-meta">'+procSel('sul3',i,'shift','Shift',x.shift||D.shift,SHIFT_OPTS)+procSel('sul3',i,'time','Time',x.time,TIME_OPTS,'Select time')+'</div>'+
  '<div class="process-grid"><div class="process-card"><h3>Reactor Analysis</h3><div class="process-grid">'+
- procField('sul3',i,'amr','A.M %',x.amr,'A.M result','number')+
  procField('sul3',i,'avr','A.V',x.avr,'A.V result','number')+
- procField('sul3',i,'colourr','Colour',x.colourr,'Colour result','number')+
- procField('sul3',i,'freeSulphuricr','Free sulphuric %',x.freeSulphuricr,'F.S result','number')+
- procField('sul3',i,'freeOilr','Free oil %',x.freeOilr,'Free oil result','number')+
- procField('sul3',i,'moisturer','Moisture %',x.moisturer??'','Moisture result','number')+
  '</div></div><div class="process-card"><h3>Finish Analysis</h3><div class="process-grid">'+
  procField('sul3',i,'am','A.M %',x.am,'A.M result','number','min. 96%')+
  procField('sul3',i,'av','A.V',x.av,'A.V result','number','175 – 185')+
@@ -9496,7 +9614,7 @@ $('sv').onclick=()=>saveReport('all');
 $('shr').onclick=()=>{const r=snap();if(msg(r,'all').indexOf('\n')<0){toast('Nothing to share yet');return}openSend(r,false,'all')};
 $('nw').onclick=()=>{D=blank();phApply(false);markAllDirty();keep();S.t=0;S.page='module';render();toast('New empty report')};
 $('lst').onclick=()=>{const R=DB.recs.slice().sort((a,b)=>(b.date+b.shift).localeCompare(a.date+a.shift));if(!R.length){toast('No saved report yet');return}
-load(R[0]);D.id=null;D.date=TD();markAllDirty();keep();S.page='module';render();toast('Last report copied. Edit and save')};
+load(R[0]);D.id=null;D.date=TD();(D.liq||[]).forEach(x=>{x.ph1='';x.ph2='';delete x.ph;x.ph1Time='';x.ph2Time=''});(D.phx||[]).forEach(x=>{x.v1='';x.v2=''});D.phTime1='';D.phTime2='';phApply(false);markAllDirty();keep();S.page='module';render();toast('Last report copied. pH results cleared - old ones stay in History')};
 $('dt').onchange=e=>{const nd=e.target.value||TD();
  /* editing a saved report (opened from History): just move it to the new date, keep ALL recorded data */
  if(D.id){
@@ -9511,7 +9629,7 @@ $('dt').onchange=e=>{const nd=e.target.value||TD();
 
 $('backHome').onclick=()=>{S.page='home';render();window.scrollTo(0,0)};
 $('backDaily').onclick=()=>{S.page='home';S.rm=null;document.body.classList.remove('documentation-standalone');render();window.scrollTo(0,0);try{parent.setModuleActive&&parent.setModuleActive('dr')}catch(e){}};
-$('th').onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark'}; $('xlOpen').onclick=async()=>{const b=$('xlOpen');if(b.disabled)return;b.disabled=true;const old=b.textContent;b.textContent='Opening...';try{const res=await fetch('/api/open-excel',{method:'POST'});let data={};try{data=await res.json()}catch(e){}if(!res.ok||!data.ok)throw new Error(data.error||'Could not open Excel');toast('Opened file Cloud: '+data.workbook);dbStatus('ok','Database: Firebase connected — '+data.workbook+' · opened in Excel')}catch(e){toast('Could not open Cloud: '+(e&&e.message?e.message:''))}finally{b.disabled=false;b.textContent=old}};
+window.__ascToggleTheme=()=>{const r=document.documentElement,d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark'}; $('xlOpen').onclick=async()=>{const b=$('xlOpen');if(b.disabled)return;b.disabled=true;const old=b.textContent;b.textContent='Opening...';try{const res=await fetch('/api/open-excel',{method:'POST'});let data={};try{data=await res.json()}catch(e){}if(!res.ok||!data.ok)throw new Error(data.error||'Could not open Excel');toast('Opened file Cloud: '+data.workbook);dbStatus('ok','Database: Firebase connected — '+data.workbook+' · opened in Excel')}catch(e){toast('Could not open Cloud: '+(e&&e.message?e.message:''))}finally{b.disabled=false;b.textContent=old}};
 // Deterministic tab navigation: bind directly to each navigation button.
 // Direct handlers avoid stale/delegated handlers leaving the previous panel visible.
 Array.from($('tabs').querySelectorAll('button')).forEach(b=>{
@@ -9536,7 +9654,7 @@ Array.from($('tabs').querySelectorAll('button')).forEach(b=>{
 // Keep the Liquid tab as the deterministic landing tab whenever the app module is first opened.
 $('homePage').addEventListener('click',e=>{const b=e.target.closest('[data-home-t]');if(!b)return;const next=Number(b.getAttribute('data-home-t'));if(!Number.isInteger(next))return;S.t=next;S.page='module';S.rm=null;render();window.scrollTo(0,0);},true);
 $('v').oninput=e=>{const t=e.target;if(t.dataset.phShared){D['phTime'+t.dataset.phShared]=t.value;const h=document.querySelector('[data-ph-time-value="'+t.dataset.phShared+'"]');if(h)h.textContent=t.value||'--:--';keep();return}if(t.dataset.rmf){RMD[t.dataset.rmf]=t.value;paintSpec(t);keep();return}if(t.dataset.texC){const x=D[t.dataset.s]&&D[t.dataset.s][+t.dataset.i];const c=x&&Array.isArray(x.custom)?x.custom[+t.dataset.ci]:null;if(c){c[t.dataset.texC]==null&&(c[t.dataset.texC]='');c[t.dataset.texC]=t.value;keep()}return}const f=t.dataset.f;if(!f||t.tagName==='SELECT')return;const x=D[t.dataset.s][+t.dataset.i];x[f]=t.value;paintSpec(t);
-{const g=t.dataset.s;if(g==='liq'||g==='pl'){if(f==='s'){x.a=0;if(g==='liq')learnStack(x)}if(f==='p'){if(g==='liq'){x.s='';x.a=0;fill(x)}else{fillP(x)}const stackInput=t.closest('.rw').querySelector('[data-f="s"]');if(stackInput)stackInput.value=x.s}}if(f==='ph1'||f==='ph2'){window.phTypoChk&&window.phTypoChk(t);const o=okp(t.value,rng(x.p));t.classList.toggle('bad',o===false);t.classList.toggle('good',o===true);const field=t.closest('.ph-field'),status=field&&field.querySelector('[data-ph-status]');if(status){status.textContent=o===false?'OUT OF RANGE':o===true?'OK':'—';status.classList.toggle('bad',o===false);status.classList.toggle('good',o===true)}}}
+{const g=t.dataset.s;if(g==='liq'||g==='pl'){if(f==='s'){x.a=0;if(g==='liq'){learnStack(x,1);try{keep()}catch(e){}}}if(f==='p'){if(g==='liq'){x.s='';x.a=0;fill(x)}else{fillP(x)}const stackInput=t.closest('.rw').querySelector('[data-f="s"]');if(stackInput)stackInput.value=x.s}}if(f==='ph1'||f==='ph2'){window.phTypoChk&&window.phTypoChk(t);const o=okp(t.value,rng(x.p));t.classList.toggle('bad',o===false);t.classList.toggle('good',o===true);const field=t.closest('.ph-field'),status=field&&field.querySelector('[data-ph-status]');if(status){status.textContent=o===false?'OUT OF RANGE':o===true?'OK':'—';status.classList.toggle('bad',o===false);status.classList.toggle('good',o===true)}}}
 if(t.dataset.s==='hd'){if(f==='hp'){x.seg=x.hp;const si=t.closest('.hp-card')?.querySelector('[data-hp-seg]');if(si){si.textContent=x.hp!==''?x.hp:'—';si.classList.toggle('empty',x.hp==='')}}if(f==='hp'||f==='cpp'){x.c=holdCartons(x);const ci=t.closest('.hp-card')?.querySelector('[data-hp-c]');if(ci){ci.textContent=x.c||'—';ci.classList.toggle('empty',!x.c)}}holdLive()}keep();ks()};
 function filterLiquidMenu(input){
  const picker=input.closest('[data-liquid-picker]'),menu=picker&&picker.querySelector('[data-liquid-menu]');
@@ -10165,7 +10283,7 @@ document.addEventListener('keydown',function(e){
  function openFlow(){if(!started){started=true;frame().srcdoc=SRC}else{toFlow({type:'flow:theme',theme:theme()});loadFlow()}}
  $('homePage').addEventListener('click',e=>{const b=e.target.closest('[data-home-flow]');if(!b)return;S.page='flow';S.rm=null;render();window.scrollTo(0,0);openFlow()});
  $('processTab').onclick=e=>{e.preventDefault();S.page='flow';S.rm=null;render();window.scrollTo(0,0);openFlow()};
- $('flowShareMain').onclick=()=>toFlow({type:'flow:share-image'}); $('flowTheme').onclick=()=>$('th').click();
+ $('flowShareMain').onclick=()=>toFlow({type:'flow:share-image'}); $('flowTheme').onclick=()=>window.__ascToggleTheme&&window.__ascToggleTheme();
  new MutationObserver(()=>toFlow({type:'flow:theme',theme:theme()})).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 })();
 
@@ -10841,7 +10959,8 @@ window.__fbResolve(handle);loadWeight()})();
 (()=>{const g=id=>document.getElementById(id),E=s=>esc(s==null?'':s),redraw=()=>{try{keep()}catch(e){}render()};
 window.__PL=undefined;const PL={'Thomason 1': ['Oxi D.W.L 600 gm', 'Oxi D.W.L 1 Kg'], 'Thomason 2': ['Wafeer D.W.L 690 gm', 'Oxi D.W.L 600 gm'], 'Thomason 3': ['Brix Stain Remover 950 ml', 'BriX Bleach 950 ml'], 'Easy pack': ['Brix Degreaser 1 L'], 'Bellapack 1': ['Brix APC 400 ml', 'Dosh H.W 350 ml', 'Dosh Sh.Gel 350 ml', 'Oxi D.W.L 350 gm'], 'Bellapack 2,4,5': ['Oxi Gel H.S 165 gm', 'Bahi Gel H.S 190 gm'], 'Bellapack 3': ['Oxi Gel H.S 285 gm'], 'Cubii 1': ['Brix APC 730 ml', 'Oxi Gel L.S 900 gm', 'Brix G.C 500 ml'], 'Cubii 2': ['Brix APC 730 ml', 'Oxi Gel L.S 900 gm', 'Oxi Gel H.S 900 gm', 'Brix G.C 500 ml'], 'Cubii 3': ['Oxi Gel H.S 900 gm', 'Dosh H.W 450 ml', 'Dosh Sh.Gel 600 ml', 'Dosh Sh.Gel 1 L', 'Rivoli H.W 450 ml', 'Rivoli Sh.Gel 500 ml', 'Rivoli Sh.Gel 1 L', 'Rivoli Sh.Gel 2 L', 'Rivoli Sh.Gel 3 L'], 'Cubii 4': ['Dosh H.W 450 ml', 'Dosh Sh.Gel 600 ml', 'Dosh Sh.Gel 1 L', 'Rivoli H.W 450 ml', 'Rivoli Sh.Gel 500 ml', 'Rivoli Sh.Gel 1 L', 'Rivoli Sh.Gel 2 L', 'Rivoli Sh.Gel 3 L'], 'Cubii 5': ['Oxi F.S Conc 1 & 1.5 L', 'Oxi F.S Diluted 1 & 2 L', 'Oxi Gel L.S 2.5 Kg', 'Oxi Gel L.S 3 Kg', 'Brix APC 3 L', 'Oxi D.W.L 2.5 & 4 Kg', 'Wafeer D.W.L 4 Kg'], 'Cubii 6': ['Dosh Sh.Gel 1.8 L', 'Rivoli Sh.Gel 2 L', 'Rivoli Sh.Gel 3 L'], 'Cubii 7': ['Oxi F.S Conc 1 & 1.5 L', 'Oxi F.S Diluted 1 & 2 L', 'Oxi Gel L.S 2.5 Kg', 'Oxi Gel L.S 3 Kg'], 'Fill pack': ['Brix APC 3 L', 'Oxi Gel L.S 2.5 Kg', 'Oxi Gel L.S 3 Kg', 'Oxi F.S Conc 1 & 1.5 L', 'Oxi F.S Diluted 1 & 2 L']};
 const PFm=p=>{const n=String(p||'').toLowerCase().replace(/[^a-z0-9]/g,'');const R=[[/^oxifs/,'Oxi F.S Softener'],[/^oxigell/,'Oxi Gel L.S'],[/^oxigelh/,'Oxi Gel H.S'],[/^oxigel\d/,'Oxi Gel L.S'],[/^bahigell/,'Bahi Gel L.S'],[/^bahi/,'Bahi Gel H.S'],[/^oxid/,'Oxi DWL'],[/^wafeer/,'Wafeer DWL'],[/^brightd/,'Bright DWL'],[/^doshsh|^doshsg/,'Dosh SG'],[/^doshh/,'Dosh HW'],[/^rivolistarsh|^rivolistarsg/,'Rivoli Star SG'],[/^rivolistarh/,'Rivoli Star HW'],[/^rivolish|^rivolisg/,'Rivoli SG'],[/^rivolih/,'Rivoli HW'],[/^brixapc|^brixapa/,'Brix APC'],[/^brixg/,'Brix GC'],[/^brixfc|^brixf/,'Brix FC'],[/^brixt/,'Brix TC'],[/^brixdeg/,'Brix Degreaser'],[/^brixs/,'Brix Stain Remover'],[/^brixbl/,'Brix Bleach'],[/^brite/,'Brite Floor Cleaner'],[/^drclean/,'Dr Clean Hand Wash'],[/^brightapc/,'Bright APC'],[/^brighth/,'Bright HW']];for(const r of R)if(r[0].test(n))return r[1];return ''};
-window.__PL=(function(){try{if(window.parent.__ascWs()==='asd'){var f=window.parent.__ascFlow();return f.LP}}catch(e){}return PL})();
+window.__PL=(function(){try{if(window.parent.__ascWs()==='asd'){var f=window.parent.__ascFlow();return f.LP}}catch(e){}
+try{var f2=ASC_FL;if(f2&&f2.CF){var o={};Object.keys(f2.LP).forEach(function(k){o[ascLn(k)]=f2.LP[k]});return o}}catch(e){}return PL})();
 try{Object.keys(window.__PL||{}).forEach(function(l){if(/^bella\s?pack\s?1$/i.test(l)&&Array.isArray(window.__PL[l]))window.__PL[l]=window.__PL[l].filter(function(x){return !/^Rivoli/i.test(x)})})}catch(e){}const FST=['PolyQuart','New cationic (Stepntex DC 90)'];
 const phTy=f=>f==='Oxi F.S Softener'?FST:(liquidFamilyVariants(f)||[]);
 const phSp=(p,t)=>{const f=PFm(p||'');if(!f||!t)return null;if(f==='Oxi F.S Softener')return t===FST[0]?PH[f][0]:PH['Oxi F.S Softener New Cationic'][0];return rng(f+' '+t)||PH[f][0]||null};
@@ -11588,18 +11707,19 @@ var E=function(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){retu
 function can(){try{return typeof roOK!=='function'||roOK()}catch(e){return true}}
 /* ---------- Toilet soap filling lines (inside the Liquid Filling tab, under the liquid lines) ---------- */
 var RC='Black,Rose,Mauve,Oud,White',DC='Black,Rose,Mauve,White',JC='White,Black,Rose,Mauve',CC='Blue,Green,Rose';
-var TLN=[
+var TLN0=[
  {l:'Line 1',o:[['Dr.Clean 85 gm',180,CC],['Dr.Clean 120 gm Single',160,CC],['Dr.Clean 120 gm Bundle',290,CC],['Rivoli 165 gm',192,RC],['Joy 165 gm',192,JC]]},
  {l:'Line 2',o:[['Joy 110 gm',130,JC]]},
  {l:'Line 3',o:[['Dosh 110 gm',130,DC],['Dosh 60 gm',192,DC],['Dosh 60 gm Export',144,DC]]},
  {l:'Line 4',o:[['Rivoli 110 gm',143,RC]]},
  {l:'Line 5',o:[['Dosh 110 gm',130,DC]]}];
+var TLN=(function(){try{var f=window.parent.__ascFlow&&window.parent.__ascFlow();if(f&&Array.isArray(f.TO))return f.TO.map(function(t){return {l:t.l,o:(t.o||[]).map(function(o){return [o[0],+o[1]||0,String(o[2]||'')]})}})}catch(e){}return TLN0})();
 var PAL=[['Rivoli 110 gm','13 x 11',143],['Rivoli & Joy 165 gm','16 x 12',192],['Dosh 110 gm (lines 3 & 5)','13 x 10',130],['Joy 110 gm','13 x 10',130],['Dosh 60 gm Export','18 x 8',144],['Dosh 60 gm (line 3)','16 x 12',192],['Dr.Clean 85 gm','18 x 10',180],['Dr.Clean 120 gm Single','16 x 10',160],['Dr.Clean 120 gm Bundle','29 x 10',290]];
-function ensure(){try{if(!Array.isArray(D.toi))D.toi=[];TLN.forEach(function(t,i){var x=D.toi[i];if(!x||x.l!==t.l)D.toi[i]={l:t.l,o:'',c:'',s:'',n:'',st:0}})}catch(e){}}
+function ensure(){try{if(!Array.isArray(D.toi))D.toi=[];var old=D.toi.slice();D.toi=TLN.map(function(t){var x=old.find(function(q){return q&&q.l===t.l});return x||{l:t.l,o:'',c:'',s:'',n:'',st:0}})}catch(e){}}
 function optOf(i){var t=TLN[i],x=D.toi[i];return t.o.find(function(q){return q[0]===x.o})}
 function toiHtml(){ensure();
  var h='<div class="pn toip" id="toiPanel"><h2>Toilet Soap Filling</h2><p class="mut" style="margin:0 0 6px;font-size:12.5px">Choose the product and colour for each toilet soap line. Button Stop stops the line.</p>';
- TLN.forEach(function(t,i){var x=D.toi[i],q=optOf(i),cols=q?q[2].split(','):[];
+ TLN.forEach(function(t,i){var x=D.toi[i],q=optOf(i),cols=q?q[2].split(',').filter(Boolean):[];
   h+='<div class="tr"><span class="tn">'+E(t.l)+'</span><select class="tp" data-toi="o" data-i="'+i+'"><option value="">All products</option>'+t.o.map(function(o){return '<option'+(o[0]===x.o?' selected':'')+'>'+E(o[0])+'</option>'}).join('')+'</select>'
   +'<select class="tc" data-toi="c" data-i="'+i+'"><option value="">Colour</option>'+cols.map(function(c){return '<option'+(c===x.c?' selected':'')+'>'+E(c)+'</option>'}).join('')+'</select>'
   +'<input class="tnote" placeholder="Note" data-toi="n" data-i="'+i+'" value="'+E(x.n)+'">'
@@ -11905,7 +12025,7 @@ function tdDefTxt(r){return (r.def||'')+(r.def&&r.dt==='P'?' (Process)':r.def&&r
 function tdCart(r){return r&&r.v===2?(parseFloat(r.cart)||0):(parseFloat(r&&r.hold)||0)+(parseFloat(r&&r.seg)||0)}
 function tdBlank(){return {line:'',fp:'',p:'',c:'',dt:'F',def:'',hp:'',cpp:'',scrap:'',note:''}}
 var TDS=tdBlank();
-function tdSkus(){var m={},a=[];TLN.forEach(function(t){t.o.forEach(function(o){if(!m[o[0]]){m[o[0]]={n:o[0],fam:o[0].split(' ')[0],st:o[1],c:[]};a.push(m[o[0]])}o[2].split(',').forEach(function(c){if(m[o[0]].c.indexOf(c)<0)m[o[0]].c.push(c)})})});return a.sort(function(x,y){return x.n.localeCompare(y.n,undefined,{numeric:true})})}
+function tdSkus(){var m={},a=[];TLN.forEach(function(t){t.o.forEach(function(o){if(!m[o[0]]){m[o[0]]={n:o[0],fam:o[0].split(' ')[0],st:o[1],c:[]};a.push(m[o[0]])}o[2].split(',').filter(Boolean).forEach(function(c){if(m[o[0]].c.indexOf(c)<0)m[o[0]].c.push(c)})})});return a.sort(function(x,y){return x.n.localeCompare(y.n,undefined,{numeric:true})})}
 function tdSku(n){return tdSkus().find(function(x){return x.n===n})}
 function tdWt(n){var m=String(n||'').match(/(\d+(?:\.\d+)?)\s*gm/i);return m?m[1]+' gm':''}
 function tdCartNow(){var h=parseFloat(TDS.hp)||0,c=parseFloat(TDS.cpp)||0;return h&&c?Math.round(h*c*100)/100:0}
